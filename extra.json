@@ -1,0 +1,12 @@
+[
+ {"id": "extra#marville", "kind": "spark", "group": "Odd couple", "batch": "2026-12-05", "title": "Paris paid a man to photograph streets it was about to demolish. Second Life has one too",
+  "fact": "In 1862 Paris named Charles Marville its official photographer, and he shot the medieval streets that were about to come down for the grand boulevards: about 425 pictures, now the main record of a city that's gone.",
+  "turn": "Game photographers are the only archive of worlds switched off by the companies that built them. Marville was paid by the demolisher too.",
+  "note": "Check when Inara Pey's Second Life blog started and how many posts carry closure notes. No memorial series of a single dying game found yet.",
+  "topics": ["Games", "History"], "source": "National Gallery of Art: Charles Marville", "url": "https://www.nga.gov/features/marville.html"},
+ {"id": "extra#hud", "kind": "spark", "group": "Odd couple", "batch": "2026-12-05", "title": "The first thing a game photographer does is switch off the HUD. Instagram is the same move",
+  "fact": "The HUD is the health bar, the map, the ammo, the quest log. Take it away and all the struggle disappears, and what's left looks effortless.",
+  "turn": "Your private self is the HUD: the health bar, the stats, the struggle. Your public self is the screenshot. We're all virtual photographers of our own lives.",
+  "note": "Check the exact wording of Duncan Harris's line about screenshots lying by leaving things out.",
+  "topics": ["Games", "Internet history and culture"], "source": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Virtual_photography"}
+]

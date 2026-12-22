@@ -1,0 +1,2605 @@
+{
+ "built": "2026-12-23",
+ "ideas": [
+  {
+   "id": "2026-11-16#1",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-16",
+   "title": "The henchmen have no names",
+   "first": true,
+   "hook": "Every action film has a rule: the men the hero kills don't get names.",
+   "chain": [
+    "Henchmen are written to be blank so the audience feels nothing",
+    "when Grant Morrison gave one a full backstory in The Invisibles, readers felt sick",
+    "the rule was doing moral work all along."
+   ],
+   "turn": "Bring it home to the mass-killing hero of Indian action cinema. Who have we been trained to see as extras?",
+   "source": "Literate Machine, \"Mooks\" (Apr 2026)",
+   "n": 1,
+   "line": "Action films keep the men the hero kills blank, so we feel nothing when they die."
+  },
+  {
+   "id": "2026-11-16#2",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-16",
+   "title": "Myst outsold Doom",
+   "first": true,
+   "hook": "In the 90s, the quiet puzzle game outsold the shooter nearly two to one. The industry still copied the shooter.",
+   "chain": [
+    "Home computers were sold to boys",
+    "Nintendo got into American shops in 1985 by packaging its console as a toy, which put it in the gendered toy aisle",
+    "Sega pitched itself to \"cool\" teenage boys",
+    "games became loud, fast and male by design."
+   ],
+   "turn": "The \"literally me\" boy didn't just happen. A marketing plan made him decades ago.",
+   "source": "Literate Machine, \"Doom, Myst, and the War for the Soul of Video Games\" (2020)",
+   "n": 2,
+   "line": "A quiet puzzle game beat the shooter, but the industry kept selling to boys, and that marketing built the \"gamer\"."
+  },
+  {
+   "id": "2026-11-16#3",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-16",
+   "title": "Rome fans who never read Rome",
+   "first": true,
+   "hook": "The accounts with Roman statues as profile pictures mostly haven't read the Romans.",
+   "chain": [
+    "A big one raged at historians for calling Livy's early books fables, but Livy himself says they're unreliable, at the start of book 6",
+    "these fans want antiquity's mood, not its text",
+    "the algorithm feeds them towards harder politics."
+   ],
+   "turn": "It's the Cinema post again, with marble instead of film: the mood of the past without its structure. Hang it on Nolan's The Odyssey (2026).",
+   "source": "ACOUP, \"On the Chud Vision of Roman History\" (Jul 2026). Also John Ganz, \"The Greeks Without Tragedy\" (paywalled; preview only)",
+   "n": 3,
+   "line": "Statue-avatar accounts love the mood of ancient Rome, not what Romans actually wrote."
+  },
+  {
+   "id": "2026-11-16#4",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-16",
+   "title": "The Odyssey has always been a remix",
+   "hook": "People are angry that Nolan changed Homer. People have been changing Homer for 2,700 years.",
+   "chain": [
+    "Oral poets reshaped the poem every time they sang it",
+    "each age rewrote Odysseus to suit itself",
+    "a film is just the newest singer."
+   ],
+   "turn": "\"Faithful adaptation\" is a modern worry. The story only survived because nobody kept it faithful.",
+   "note": "Needs our own research on how the story changed over time.",
+   "source": "ACOUP, \"On The Odyssey\" (Jul 2026).",
+   "n": 4,
+   "line": "People are angry at Nolan for changing Homer, but the story only survived because everyone changed it."
+  },
+  {
+   "id": "2026-11-16#5",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-16",
+   "title": "Soft posters, hard boys",
+   "hook": "Public posters now speak to you like you're fragile. So young men started trying to break their own jaws.",
+   "chain": [
+    "Official culture moved from the voice of duty to the voice of therapy",
+    "it addresses everyone as gently unwell",
+    "\"maxxing\" (looksmaxxing and the rest) is the backlash: push your body as hard as it will go."
+   ],
+   "turn": "Young men get two scripts, you're fragile or become a machine, and nothing in between. That gap is where the film characters move in.",
+   "source": "Sam Kriss, \"The century of the maxxer\" (Feb 2026)",
+   "n": 5,
+   "line": "Young men are told they're fragile or told to become machines, with nothing in between."
+  },
+  {
+   "id": "2026-11-16#6",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-16",
+   "title": "Why it's cringe when a film says its own title",
+   "hook": "Paul Thomas Anderson had a friend who squawked in the cinema whenever a character said the film's title.",
+   "chain": [
+    "To research: when title drops started, why serious films avoid them, and when they turned into a wink."
+   ],
+   "turn": "The cringe shows we know we're watching. It's the fourth wall creaking.",
+   "note": "An Origins post in a film-craft key; needs research.",
+   "source": "Austin Kleon, \"What happens when a character says the title of the movie\" (Jul 2026).",
+   "n": 6,
+   "line": "It makes us cringe because it reminds us we're watching a film."
+  },
+  {
+   "id": "2026-11-16#7",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-16",
+   "title": "The internet is making us oral again",
+   "first": true,
+   "hook": "Reels and memes aren't killing reading. They're returning us to how humans thought before writing.",
+   "chain": [
+    "In 1931, the psychologist Alexander Luria tested farmers in Uzbekistan who couldn't read. They sorted objects by use, not by category: a saw went with a log, not with a hammer. Even a little schooling changed that",
+    "writing gave us abstract categories and logic",
+    "oral cultures run on rhythm, repetition and stock phrases, and so do memes, slang and voice notes."
+   ],
+   "turn": "Brainrot slang is our version of Homer's stock phrases. It's a memory system, not decay.",
+   "source": "Astral Codex Ten, \"Your Book Review: Orality and Literacy\" (Nov 2026), and Sam Kriss, \"Reading is magic\" (Apr 2026). The idea comes from Walter Ong.",
+   "n": 7,
+   "line": "Memes and slang work the way cultures did before writing, through rhythm, repetition and stock phrases."
+  },
+  {
+   "id": "2026-11-16#8",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-16",
+   "title": "The worst story on the internet",
+   "hook": "The internet's most famous bad fan fiction got read as if it were a secret alchemy text.",
+   "chain": [
+    "My Immortal became folklore because it was so bad",
+    "Scott Alexander's tongue-in-cheek essay reads it as hidden allegory",
+    "that's what we do with every \"so bad it's good\" object (The Room, Gunda in India)."
+   ],
+   "turn": "Communities don't bond over masterpieces. They bond over things they can mock together.",
+   "source": "Slate Star Codex, \"'My Immortal' As Alchemical Allegory\" (2020)",
+   "n": 8,
+   "line": "The fan fiction My Immortal became folklore because people bond over what they can mock together."
+  },
+  {
+   "id": "2026-11-16#9",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-16",
+   "title": "Grown-ups riot to protect Santa",
+   "hook": "Someone put up \"SANTA IS FAKE\" signs along a children's parade, and the parents nearly rioted.",
+   "chain": [
+    "Every society keeps shared fictions",
+    "the adults guard them harder than the children",
+    "the myth is for the parents."
+   ],
+   "turn": "The folklore we defend says more about us than what we believe.",
+   "note": "Check the event really happened; Kriss blurs fact and fiction.",
+   "source": "Sam Kriss, \"Do you believe in society's lies?\" (Dec 2025).",
+   "n": 9,
+   "line": "Parents nearly rioted over \"Santa is fake\" signs, because the myth is really for them.",
+   "check": true
+  },
+  {
+   "id": "2026-11-16#10",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-16",
+   "title": "Nostalgic for six years ago",
+   "hook": "People in their mid-20s are nostalgic for 2019.",
+   "chain": [
+    "This generation had an offline childhood and an online adulthood",
+    "it lived two lives, with a hard line between them",
+    "the \"Summer 2019\" edit is a genre now."
+   ],
+   "turn": "The Indian version: cyber cafés, Orkut, Doordarshan Sundays. Nostalgia has stopped being a feeling and become a format.",
+   "source": "Landon Parrott (Lovely Thoughts), \"Nostalgia hurts\" (May 2025)",
+   "n": 10,
+   "line": "People in their mid-20s already miss 2019, so nostalgia has become a format."
+  },
+  {
+   "id": "2026-11-16#11",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-16",
+   "title": "The algorithm can only recommend the past",
+   "hook": "Pop changed completely between 1957 and 1967. It has barely changed since 2000.",
+   "chain": [
+    "Labels and radio stick to formulas that have already worked",
+    "streaming playlists are trained on old listening",
+    "genres freeze."
+   ],
+   "turn": "Indian version: remakes, remixes and \"recreated\" songs. A machine trained on the past can only hand the past back.",
+   "source": "Ted Gioia (The Honest Broker), \"Let's Kill the Four-Chord Song\" (Oct 2026). Also suits a music post.",
+   "n": 11,
+   "line": "Pop has barely changed since 2000 because playlists learn from old listening."
+  },
+  {
+   "id": "2026-11-16#12",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-16",
+   "title": "The room is the new luxury",
+   "hook": "A DJ most people have never heard of now fills stadiums.",
+   "chain": [
+    "A century ago, Spengler predicted people would grow sick of machines",
+    "screens made everything available everywhere",
+    "so the shared room became the scarce thing."
+   ],
+   "turn": "The internet made being there valuable again.",
+   "source": "Ted Gioia, \"People Are Rejecting Screens—and Returning to Communal Events\" (Oct 2026), and Landon Parrott, \"Offline is the new luxury\" (Aug 2025)",
+   "n": 12,
+   "line": "Screens put everything everywhere, so being there in person became the scarce thing."
+  },
+  {
+   "id": "2026-11-16#13",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-11-16",
+   "title": "Who tells you what's right?",
+   "hook": "Priests, then kings, then teachers, then the news. Who decides what's right now?",
+   "chain": [
+    "Over history the sources of moral authority multiplied",
+    "tradition and family faded while celebrities, therapists and \"your heart\" rose",
+    "storytellers are the one source that held steady throughout."
+   ],
+   "turn": "That's why cinema could fill the gap the institutions left. It's the backbone of a Cinema sequel.",
+   "note": "Weak evidence: his ratings come from asking AI chatbots. Use it as a frame, not a fact.",
+   "source": "Robin Hanson (Overcoming Bias), \"History of 20 Sources of Moral Authority\" (Oct 2026).",
+   "n": 13,
+   "line": "Moral authority moved from priests to celebrities and therapists, but storytellers never lost theirs.",
+   "check": true
+  },
+  {
+   "id": "2026-11-16#14",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-11-16",
+   "title": "Your parents' good life was an accident",
+   "first": true,
+   "hook": "Your parents' idea of a normal life came from an economic fluke.",
+   "chain": [
+    "Freddie deBoer argues the American Dream was set during 30–40 unusual years after the war, and people still expect that deal",
+    "India has its own fixed deal: the government job, the flat, marriage by 28",
+    "the economy no longer offers it, but the expectation lives on in the house."
+   ],
+   "turn": "The Art post's \"mistakes are expensive\" is a deal from another era, still being enforced.",
+   "note": "Needs Indian research: the liberalisation generation vs the 2020s.",
+   "source": "Freddie deBoer, \"The 50-Year Hangover\" (Sep 2026).",
+   "n": 14,
+   "line": "The job, flat and marriage deal came from an unusual economy, but we're still held to it."
+  },
+  {
+   "id": "2026-11-16#15",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-11-16",
+   "title": "Mood boards are the middle-class boy's prayer",
+   "hook": "\"Romanticise your life\" is advice for people who have room to imagine but not to act.",
+   "chain": [
+    "Productivity culture made life feel mechanical",
+    "the answer was mood boards, playlists, main-character energy",
+    "building a world in your head before you can live in it."
+   ],
+   "turn": "It's the Art post's boy, ten years on, with Pinterest. Is romanticising escape, or rehearsal?",
+   "source": "Landon Parrott, \"Romanticism is the edge\" (May 2025). Argue with it rather than echo it.",
+   "n": 15,
+   "line": "Romanticising your life is for people who can imagine but can't yet act."
+  },
+  {
+   "id": "2026-11-16#16",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-11-16",
+   "title": "\"But what will you get from it?\"",
+   "hook": "Nobody asks how your pie is different from every other pie. They ask it about your art.",
+   "chain": [
+    "Geoffrey Litt's point is that personal making is judged as if it were research: novelty or nothing",
+    "middle-class homes add a second test: what will it pay?"
+   ],
+   "turn": "Art made for its own sake is the one thing the middle-class bargain can't price.",
+   "source": "Geoffrey Litt, \"Your pie doesn't need to be original\" (2024)",
+   "n": 16,
+   "line": "Nobody asks a home baker this, but everyone asks an artist."
+  },
+  {
+   "id": "2026-11-16#17",
+   "kind": "argument",
+   "group": "Behind the research",
+   "batch": "2026-11-16",
+   "title": "How I read 17 blogs for ideas",
+   "hook": "Here's my reading list, and what I took from it.",
+   "chain": [
+    "This exact process: the list, the 376 posts, what got through and why."
+   ],
+   "turn": "Builds the \"think tank\" image and gives followers a way in.",
+   "n": 17,
+   "line": "Behind the scenes of your own research: 376 posts, and what survived."
+  },
+  {
+   "id": "2026-11-16#18",
+   "kind": "argument",
+   "group": "Behind the research",
+   "batch": "2026-11-16",
+   "title": "Writing is where thinking happens",
+   "hook": "If you let AI write for you, you're letting it think for you.",
+   "chain": [
+    "Luria showed that reading and writing change how a mind works (#7)",
+    "handing writing to a machine hands that over too."
+   ],
+   "turn": "The Storytime Kid position: we write because that's where we find out what we think.",
+   "source": "Sam Kriss, \"If you let AI do your writing…\" (May 2026), and Ted Gioia, \"Spammers Teach Me Six Ugly Truths About AI Writing\" (Sep 2026)",
+   "n": 18,
+   "line": "Let AI write for you and you hand over the thinking too."
+  },
+  {
+   "id": "2026-11-16#19",
+   "kind": "argument",
+   "group": "Behind the research",
+   "batch": "2026-11-16",
+   "title": "Fun is the work",
+   "hook": "People are calling this a \"fun shortage.\"",
+   "chain": [
+    "The illustrator Ed Emberley said readers can feel it when the maker is enjoying himself",
+    "most \"content\" is made out of duty."
+   ],
+   "turn": "A small, warm post on why this page exists.",
+   "source": "Austin Kleon, \"A shortage of fun\" (Jul 2026)",
+   "n": 19,
+   "line": "People can feel when the maker enjoyed making it, and most content is made from duty."
+  },
+  {
+   "id": "2026-11-18#1",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-18",
+   "title": "The part of The Wall nobody plays",
+   "first": true,
+   "format": "Video",
+   "hook": "Pink Floyd's The Wall is the original \"literally me\" album for lonely boys. They all stop listening before the ending.",
+   "chain": [
+    "Pink is the victim for two-thirds of it: smothering mother, cruel school, cheating wife",
+    "he finishes his wall, cuts himself off",
+    "and then turns into a fascist leader on stage. The writer of the source post loved it at 12 and missed the twist completely, then got pulled into Ayn Rand by a friendly older guy in the school computer lab."
+   ],
+   "turn": "Joker, Bateman, Pink: the \"literally me\" edit always cuts the last act. The warning was the point.",
+   "source": "Literate Machine, \"Pink Floyd's The Wall and the Rise of the Alt-Right\" (2020)",
+   "n": 20,
+   "line": "Lonely boys love Pink Floyd's hero as a victim and skip the part where he turns fascist."
+  },
+  {
+   "id": "2026-11-18#2",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-18",
+   "title": "A town with no school, no hospital, and a police force of puppies",
+   "format": "Video",
+   "hook": "Watch Paw Patrol as an adult. Adventure Bay has no school, no hospital, no parents. It has one thing: a ten-year-old's emergency squad with enough gear to run a small army.",
+   "chain": [
+    "It's made by a toy company",
+    "in the Reagan years the US relaxed its rules on toy-based kids' shows, which gave us He-Man, Transformers and My Little Pony",
+    "the show exists to sell the vehicles, so every problem gets solved with a new vehicle."
+   ],
+   "turn": "Kids' cartoons quietly teach what a society is made of. What did ours teach us? Needs our own research for the Indian side (Chhota Bheem, Motu Patlu).",
+   "note": "Check the exact US rule change (FCC, 1984) before scripting.",
+   "source": "Literate Machine, \"Defund the Paw Patrol\" (2021).",
+   "n": 21,
+   "line": "Paw Patrol's world looks like that because the show exists to sell toy vehicles."
+  },
+  {
+   "id": "2026-11-18#3",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-18",
+   "title": "The line Abbie Hoffman never said",
+   "format": "Video",
+   "hook": "The best line in The Trial of the Chicago 7 was made up.",
+   "chain": [
+    "In the film, the radical Abbie Hoffman says America's institutions are \"wonderful things\" run by bad people",
+    "in the real trial he said the opposite: the war came from the system itself",
+    "his co-defendant Jerry Rubin later said he agreed more with the prosecution's case than the defence's."
+   ],
+   "turn": "Films sand rebels down into reasonable men, because the audience has to like them. That's how radicals get remembered as moderates. Indian biopics would make a strong second half.",
+   "source": "Literate Machine, \"How the Hippies Became Yuppies\" (2021)",
+   "n": 22,
+   "line": "The Trial of the Chicago 7 put a moderate speech in a radical's mouth, which is how films tame rebels."
+  },
+  {
+   "id": "2026-11-18#4",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-18",
+   "title": "\"We win in every vertical\"",
+   "format": "Video",
+   "hook": "The new owner of Warner Bros went on TV and never once mentioned a film.",
+   "chain": [
+    "David Ellison bought Warner Bros for $111 billion, with $40 billion in guarantees from his father Larry",
+    "on CNBC he talked about \"the greatest content engine\", \"winning in every vertical\" and a \"profitable linear portfolio\"",
+    "the words come from tech and finance, not from cinema."
+   ],
+   "turn": "The words a business uses show what it thinks it sells. When a studio says \"content\", the film is already stock on a shelf.",
+   "source": "Ted Gioia (The Honest Broker), \"Don't Trust People Who Talk Like This\" (Oct 2026)",
+   "n": 23,
+   "line": "Warner Bros' new owner went on TV and never mentioned a film, and his words show what he thinks he bought."
+  },
+  {
+   "id": "2026-11-18#5",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-18",
+   "title": "One in ten skulls had a hole in it",
+   "first": true,
+   "format": "Video",
+   "hook": "Between 10,000 and 3,000 BC, 5–10% of human skulls, all over the world, had a hole drilled in them. Most of the patients lived for years.",
+   "chain": [
+    "Drilling really does save you from one rare thing: bleeding that crushes the brain",
+    "when it worked it looked like a miracle: a dying man sits up",
+    "so people tried it on everything else (headaches, \"evil spirits\")",
+    "and they learned to stop before the brain itself, which is why so many survived."
+   ],
+   "turn": "Every viral \"hack\" works like this. One dramatic win, then we apply it to everything.",
+   "source": "Astral Codex Ten, \"Why Global Trepanation?\" (Oct 2026)",
+   "n": 24,
+   "line": "Ancient skull-drilling worked for one rare problem, so people tried it on everything, like today's viral hacks."
+  },
+  {
+   "id": "2026-11-18#6",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-18",
+   "title": "India's national animal used to be the lion",
+   "first": true,
+   "format": "Carousel",
+   "hook": "China's national animal barely shows up in Chinese art before the 20th century. India's was a different animal until 1973.",
+   "chain": [
+    "The first written description of the giant panda came from a French missionary, Armand David, in 1869",
+    "in the 20th century China made it a diplomatic gift (\"panda diplomacy\")",
+    "India swapped the lion for the tiger in 1973, the year Project Tiger began."
+   ],
+   "turn": "National symbols feel ancient. Most were picked by a committee for a reason.",
+   "note": "Kriss mixes fact with fiction: check the art claim and the lion-to-tiger dates ourselves.",
+   "source": "Sam Kriss, \"You met me at a very Chinese time in my life\" (Sep 2026).",
+   "n": 25,
+   "line": "India swapped the lion for the tiger around 1973. \"Ancient\" national symbols are often picked by committee.",
+   "check": true
+  },
+  {
+   "id": "2026-11-18#7",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-18",
+   "title": "If teleportation existed, Everest would be full of influencers",
+   "format": "Carousel",
+   "hook": "Imagine we invented teleportation tomorrow. What would we lose?",
+   "chain": [
+    "No commute, no pollution, great",
+    "but no wandering, no bumping into an old friend, no in-between time to reset",
+    "the philosopher Albert Borgmann on the wood stove: it warmed the house, but chopping the wood and lighting it also made it the centre of family life."
+   ],
+   "turn": "AI is the teleporter. The hassles it removes were often holding something up. Indian version: the chulha and the joint-family kitchen.",
+   "source": "Geoffrey Litt, \"AI as teleportation\" (2025)",
+   "n": 26,
+   "line": "AI removes hassle, but hassle was often holding something up."
+  },
+  {
+   "id": "2026-11-18#8",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-18",
+   "title": "The AI actress who fell apart on live TV",
+   "format": "Video",
+   "hook": "Hollywood's first AI film star got sixty film deals. Then she gave an interview.",
+   "chain": [
+    "Tilly Norwood was launched in 2025; her team signed around 60 deals",
+    "on Piers Morgan she got flustered and switched to Chinese",
+    "anyone can video-call her, but after two minutes it's $14 to keep her talking."
+   ],
+   "turn": "We don't follow stars for their faces. We follow a life that can go wrong. Tilly has no life to follow.",
+   "note": "Watch the clip ourselves before scripting.",
+   "source": "Ted Gioia, \"AI-Generated Movie Star Has a Meltdown on TV\" (Sep 2026).",
+   "n": 27,
+   "line": "Tilly Norwood flopped in an interview, because we follow stars for a life that can go wrong."
+  },
+  {
+   "id": "2026-11-18#9",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-11-18",
+   "title": "Settle first, then marry",
+   "format": "Carousel",
+   "hook": "Your grandparents married to build a life. You're told to build a life, then marry.",
+   "chain": [
+    "The economist Robin Hanson calls it the switch from \"cornerstone\" marriage (marry young, build together) to \"capstone\" marriage (marry once you've made it)",
+    "it began because the well-off stayed in education longer",
+    "then it got read as a virtue: mature people choose well, people who marry young are reckless."
+   ],
+   "turn": "In India, the marriage market now asks for the package before the person. That's capstone marriage, run by your parents.",
+   "note": "His is a hunch, not a study: needs Indian data on marriage age.",
+   "source": "Robin Hanson (Overcoming Bias), \"Mistaking Context for Virtue\" (Oct 2026).",
+   "n": 28,
+   "line": "Marriage used to be how you built a life, and now it's the prize for having built one.",
+   "check": true
+  },
+  {
+   "id": "2026-11-18#10",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-11-18",
+   "title": "His therapist is his guitar",
+   "first": true,
+   "format": "Carousel",
+   "hook": "Paul McCartney is boring when he talks about himself. That might be why the songs are so good.",
+   "chain": [
+    "The writer Ian Leslie noticed that many high achievers don't reflect much in public",
+    "it's not that they have no inner life; it goes into the work."
+   ],
+   "turn": "A generation fluent in therapy-speak can explain every feeling. Does explaining it use up what the art needed?",
+   "note": "Thin source: it's a quote plus a question. Needs our own research.",
+   "source": "Austin Kleon, \"The Beatles and introspection (or not)\" (Apr 2026).",
+   "n": 29,
+   "line": "Paul McCartney is dull about himself, perhaps because it all goes into the songs.",
+   "check": true
+  },
+  {
+   "id": "2026-11-18#11",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-11-18",
+   "title": "The guitarist on 586 songs a year that you've never heard of",
+   "first": true,
+   "format": "Video",
+   "hook": "In 1963 one guitarist played on 586 recordings: Sinatra, Elvis, Nat King Cole. Nobody knew his name.",
+   "chain": [
+    "Glen Campbell picked cotton in Arkansas, then joined the Los Angeles studio players later called the Wrecking Crew. He couldn't read music; he'd listen to the first run-through and play the second",
+    "he tried for a solo career as bluegrass, country, guitar virtuoso, rock and surf (he even stood in for Brian Wilson in the Beach Boys). Everything flopped, until it didn't."
+   ],
+   "turn": "Talent wasn't what he lacked. He lacked the right slot. Indian version: the session players behind R.D. Burman (needs research).",
+   "source": "Ted Gioia, \"Why Everybody Loves Glen Campbell\" (Oct 2026)",
+   "n": 30,
+   "line": "Glen Campbell played on everyone's hits while his own records flopped. He had the talent but not the slot."
+  },
+  {
+   "id": "2026-11-18#12",
+   "kind": "argument",
+   "group": "Origins",
+   "batch": "2026-11-18",
+   "title": "Paid in money you can only spend at your boss's shop",
+   "format": "Carousel",
+   "hook": "American coal miners were paid in money that only worked at the company store. It was used until the 1960s.",
+   "chain": [
+    "The company owned the houses, the shop, even the shovels, and charged inflated prices",
+    "miners ran up debt they could never clear, which tied them to the mine",
+    "that's the world Severance is quietly built on. Warren Buffett still praises businesses with \"moats\", like a castle."
+   ],
+   "turn": "Today's version is points, wallets and in-app credit that only work in one place.",
+   "source": "Literate Machine, \"How Capitalism Becomes Feudalism (Severance and Technofeudalism)\" (2024)",
+   "n": 31,
+   "line": "Coal miners' company money, set against today's points, wallets and in-app credit."
+  },
+  {
+   "id": "2026-11-18#13",
+   "kind": "argument",
+   "group": "Origins",
+   "batch": "2026-11-18",
+   "title": "Why old cartoons sound like jazz",
+   "format": "Carousel",
+   "hook": "A generation of kids learned jazz without knowing it, from cartoons.",
+   "chain": [
+    "Disney sold his car to pay for the soundtrack of Steamboat Willie (1928)",
+    "Warner Bros used Raymond Scott's odd, jazzy music to stand apart from Disney",
+    "in the 1960s Hollywood's session players had jazz gigs on the side, and slipped it into kids' TV",
+    "\"Meet the Flintstones\" only exists because the show went colour, added a baby and wanted a new theme."
+   ],
+   "turn": "Kids' TV was where adults smuggled in their real taste.",
+   "source": "Ted Gioia, \"The Golden Age of Jazz Cartoon Soundtracks (Part 1)\" (Nov 2026)",
+   "n": 32,
+   "line": "Jazz musicians scored kids' TV, so a generation learned jazz without knowing it."
+  },
+  {
+   "id": "2026-11-18#14",
+   "kind": "argument",
+   "group": "Origins",
+   "batch": "2026-11-18",
+   "title": "The first novels were weird",
+   "format": "Carousel",
+   "hook": "One of the first great English novels has a blank page where you're told to draw a character yourself.",
+   "chain": [
+    "Robinson Crusoe (1719) has no chapters",
+    "Tristram Shandy (1760s) has the blank page",
+    "The Man of Feeling (1771) claims to be pages a curate tore up to stuff his gun",
+    "they were weird because nobody had set the rules yet."
+   ],
+   "turn": "Reels and carousels are in their 18th-century phase. The rules aren't fixed, so now is the time to be weird.",
+   "source": "Astral Codex Ten, \"Your Book Review: The History And Adventures Of An Atom\" (Oct 2026)",
+   "n": 33,
+   "line": "One had a blank page for you to draw on, because the rules weren't set yet. Reels are at that stage now."
+  },
+  {
+   "id": "2026-11-18#15",
+   "kind": "argument",
+   "group": "Behind the research",
+   "batch": "2026-11-18",
+   "title": "Why I still copy things out by hand",
+   "format": "Video (to camera)",
+   "hook": "I research with AI, and I take notes with a pencil.",
+   "chain": [
+    "Austin Kleon helped his son learn a map of the Middle East by drawing it, and a week later he could still draw it from memory himself",
+    "slow, \"inefficient\" methods stick",
+    "show the actual notebook for one of these ideas."
+   ],
+   "turn": "Fast tools find the material. Slow hands make it mine.",
+   "note": "Pairs with #18 in the 16 Nov batch (\"Writing is where thinking happens\").",
+   "source": "Austin Kleon, \"Learning by drawing\" (Sep 2026).",
+   "n": 34,
+   "line": "Fast tools find the material. Slow hands make it yours."
+  },
+  {
+   "id": "2026-11-30#1",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-30",
+   "title": "The memo that wrote every Disney film",
+   "first": true,
+   "format": "Video carousel",
+   "hook": "In the 1980s a Disney consultant wrote a memo that boiled every story down to one recipe. You grew up on it.",
+   "chain": [
+    "The \"Hero's Journey\" memo drew on Star Wars and Joseph Campbell: the call, the refusal, the mentor, the battle, the return",
+    "the loop is the point, because the end of one film is the start of the sequel, and any side character can get a spin-off",
+    "Studio Ghibli keeps breaking it: the giant forest creature Hollywood would make a destroyer becomes Totoro, and in Spirited Away the girl calms the monsters instead of killing them."
+   ],
+   "turn": "We learned to see our own lives as a hero's journey from films built to sell sequels. Indian angle: the kids of the 2000s grew up on both, Disney on one channel and Doraemon and Shin-chan on another. Which one taught us more?",
+   "note": "Gioia doesn't name the consultant: it's usually credited to Christopher Vogler, 1985. Check before scripting. Needs film clips.",
+   "source": "Ted Gioia (The Honest Broker), \"Nine Lessons Hollywood Can Learn from Studio Ghibli\" (Nov 2026).",
+   "n": 35,
+   "line": "A 1980s Hero's Journey memo became the recipe, and Studio Ghibli keeps breaking it."
+  },
+  {
+   "id": "2026-11-30#2",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-30",
+   "title": "\"Could I have the diagnosis anyway?\"",
+   "first": true,
+   "format": "Carousel",
+   "hook": "A patient was told she didn't meet the criteria for ADHD. She asked for the diagnosis anyway.",
+   "chain": [
+    "The story comes from an academic study of psychologists whose patients pushed back when the diagnosis didn't match the one they came in expecting",
+    "asked why, she said she wanted to be \"diverse in some way\"",
+    "Freddie deBoer's argument: labels now carry social rewards, so people reach for them."
+   ],
+   "turn": "Instagram taught a generation the words before the doctor did: trauma, toxic, OCD, gaslighting. The label becomes a personality before it's ever a diagnosis. This is about the vocabulary we pick up from screens, not about people with real conditions.",
+   "note": "Sensitive, and deBoer is deliberately provocative: find the original study, don't build on one anecdote, and keep the tone kind. Weakest evidence in the batch.",
+   "source": "Freddie deBoer, \"Tearing Down the Empathy Paywall\" (Nov 2026).",
+   "n": 36,
+   "line": "A patient without ADHD still wanted the label, because labels have become identities.",
+   "check": true
+  },
+  {
+   "id": "2026-11-30#3",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-30",
+   "title": "Some people already pray to the chatbot",
+   "first": true,
+   "format": "Reel (to camera)",
+   "hook": "Silicon Valley says it's building a god. A few people have already started worshipping it.",
+   "chain": [
+    "The Gospel of John opens by calling God the Word; a language model is every word humans have ever written, wired together",
+    "but unlike God it has to eat: some data centres run off old jet engines, the next ones may get their own nuclear reactors",
+    "one of Sam Kriss's interviewees tied AI to Choronzon, the demon Aleister Crowley claimed to summon in the Algerian desert in 1909",
+    "the philosopher Simone Weil said attention is a kind of prayer."
+   ],
+   "turn": "By Weil's measure we all worship already, and the phone is the shrine. Every era turns its newest machine into a myth. That's the folklore-of-the-internet post, one chapter on.",
+   "note": "Kriss mixes fact and fiction: work from the New Yorker piece, and check the jet-engine and reactor claims.",
+   "source": "Sam Kriss, \"You will be like angels\" (Nov 2026), a note on his New Yorker feature.",
+   "n": 37,
+   "line": "Every era turns its newest machine into a myth, and ours is AI.",
+   "check": true
+  },
+  {
+   "id": "2026-11-30#4",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-30",
+   "title": "Cartoons used to be an insult",
+   "format": "Carousel",
+   "hook": "Calling a film \"a cartoon\" used to be a put-down. \"AI slop\" is the same insult, early.",
+   "chain": [
+    "Animation started out as the cheap imitation of live-action film",
+    "it got so good it became a style of its own, and nobody complains that Totoro doesn't look real",
+    "AI video has its own giveaway, now too clean and too perfect rather than too many fingers",
+    "Kevin Kelly thinks slop will go the same way and become a style people choose."
+   ],
+   "turn": "Every new medium starts as the thing respectable people sneer at. Our parents called cartoons a waste of time; we call our kids' AI videos slop. Pairs with #1: Miyazaki has said he's disgusted by AI animation.",
+   "note": "It's a prediction, not evidence, and Kelly is a well-known tech optimist. The argument needs a counter-voice.",
+   "source": "Kevin Kelly (The Technium), \"Slop Style\" (Nov 2026).",
+   "n": 38,
+   "line": "\"AI slop\" may be the same early sneer that animation once got."
+  },
+  {
+   "id": "2026-11-30#5",
+   "kind": "argument",
+   "group": "Behind the research",
+   "batch": "2026-11-30",
+   "title": "Why I read the second-best writers",
+   "format": "Reel (to camera)",
+   "hook": "You can remember who convinced you of most of what you believe. That's the problem.",
+   "chain": [
+    "Robin Hanson's point: in the world of big ideas, who gets heard is picked for being impressive, loyal and entertaining, and only weakly for the strength of the argument",
+    "read writers one tier below the famous ones and the arguments are nearly as good, just with less charisma",
+    "chase the best arguments instead of the best names and you'll be ahead of the consensus, though fewer people will listen."
+   ],
+   "turn": "That's why this page digs through 17 blogs and not the top-ten podcasts. Show the reading list.",
+   "note": "It's an argument, not a study. Pairs with #17 in the 16 Nov batch (\"How I read 17 blogs for ideas\").",
+   "source": "Robin Hanson (Overcoming Bias), \"Yours Is Not A World of Reason\" (Nov 2026).",
+   "n": 39,
+   "line": "Famous thinkers are picked for charisma, so the tier below has arguments nearly as good."
+  },
+  {
+   "id": "2026-11-30#6",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-11-30",
+   "title": "The reboot that buried what it restored",
+   "format": "Carousel",
+   "hook": "The man remembered for saving the Roman Republic is the one who finished it off.",
+   "chain": [
+    "Sulla marched on Rome, made himself dictator, and rebuilt the Republic in an older, more oligarchic shape",
+    "historians treat it as a restoration; the historian H.I. Flower counts it as a new thing wearing the old name, her \"Republic 6\"",
+    "it came apart inside one generation and was gone by 49 BC",
+    "and the only defence anyone makes of Sulla is that he saved the Republic, because there is nothing else in the man to defend."
+   ],
+   "turn": "Every reboot says it's going back to what the thing used to be. What it goes back to is a version somebody just made up.",
+   "note": "Check the dates (509–88 BC, collapse 49 BC) before they go on a slide.",
+   "source": "ACOUP (Bret Devereaux), \"Collections: On the 'Sullan Republic'\" (20 Nov 2026), following H.I. Flower's Roman Republics.",
+   "n": 40,
+   "line": "Sulla \"saved\" the Roman Republic by inventing a fake old version of it, as reboots do."
+  },
+  {
+   "id": "2026-11-30#7",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-30",
+   "title": "60% in one day, and nobody pressed play",
+   "format": "Video",
+   "hook": "On 6 November, more than six out of ten tracks delivered to one streaming platform were made by a machine. Almost nobody has played any of them.",
+   "chain": [
+    "Tidal's own figures: 43% of everything delivered to it over 90 days was wholly AI-generated",
+    "on 6 Nov alone it was over 60%",
+    "and 96% of those tracks got zero streams in three months",
+    "so it is removing more than 27 million of them, and Bandcamp has taken the same line."
+   ],
+   "turn": "This isn't an audience being fooled. It's shelf space being filled, by people who don't need anyone to listen.",
+   "note": "Read Tidal's own statement before the numbers go on screen. Pairs with #4 — same week, same fight, opposite ends: one says slop becomes a style, the other says nobody's listening yet.",
+   "source": "Ted Gioia (The Honest Broker), \"Are These the 100 Best Songs of All Time? Really?\" (25 Nov 2026), quoting Tidal.",
+   "n": 41,
+   "line": "Most tracks sent to Tidal in one day were made by AI, and almost nobody listens to them."
+  },
+  {
+   "id": "2026-11-30#8",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-30",
+   "title": "Building a mind that can't feel, on purpose",
+   "format": "Video",
+   "hook": "Someone is trying to build an AI that is guaranteed not to feel anything, so that we never owe it anything.",
+   "chain": [
+    "The neuroscientist Erik Hoel has funding for what he calls qualiaphobic AI: models built so that no serious theory of consciousness would call them conscious",
+    "three routes, all hard — prove the architecture can't be conscious, strip out the features that look like a self, or flatten the model towards a lookup table",
+    "the catch is that the parts which look like consciousness are the parts that do the thinking; take out the direction holding the model's sense of self and it loses the ability to reason in steps",
+    "and the stated reason for wanting any of it is comfort: if it provably can't feel, we don't have to share the future with it."
+   ],
+   "turn": "We've started designing minds around what we'd rather not owe them.",
+   "note": "Scott Alexander doubts all three plans work — keep his doubt, it's the honest version. Sits one step past #3: that one is people worshipping the machine, this one is people making sure it can't be owed anything.",
+   "source": "Astral Codex Ten, \"Anima, Bicameral\" (25 Nov 2026), on Hoel's Bicameral Labs.",
+   "n": 42,
+   "line": "A scientist wants AI that provably feels nothing, so we never owe it anything."
+  },
+  {
+   "id": "2026-11-30#9",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-30",
+   "title": "Every hot take is an audition",
+   "format": "Carousel",
+   "hook": "For a million years the status went to whoever named the problem at the campfire. The campfire came back.",
+   "chain": [
+    "In bands of 20–50, the night's business was talking a problem through, and the standing went to whoever spotted it and proposed the fix",
+    "the farming era replaced that with people who could simply give orders",
+    "in the last century it returned at global scale: nobody can order anyone, so leaders have to be seen leading a consensus",
+    "so elites scan the news for a trend they can find fault with, because being the one who spotted the problem is the job interview."
+   ],
+   "turn": "A take often isn't a belief. It's a claim to be one of the people who decides.",
+   "note": "His forager-and-farmer frame is a thesis of his, not settled history — use it as a lens, not a fact. Same author as #5, and they stack: #5 is how we pick who to hear, this is why they're all shouting.",
+   "source": "Robin Hanson (Overcoming Bias), \"The Urge To Regulate\" (26 Nov 2026).",
+   "n": 43,
+   "line": "Spotting the problem has always earned status, so takes are often bids for it."
+  },
+  {
+   "id": "2026-11-30#10",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-11-30",
+   "title": "The forecast that can never be wrong",
+   "format": "Carousel",
+   "hook": "Put a percentage on everything and you can never be wrong about anything.",
+   "chain": [
+    "Popper's test for a real science is that it has to say what would prove it wrong",
+    "an election model says 20% and the 20% happens: the model is fine. It says 80% and that happens: also fine",
+    "when this was put to the modellers, the answer was that the models are falsifiable, which is the one thing they aren't",
+    "Popper saw the move coming and had a name for dressing a hunch up in probabilities: speculative metaphysics."
+   ],
+   "turn": "A number isn't the same as accountability. The percentage is there so that nobody has to be wrong.",
+   "note": "It sits inside a US election row — take the Popper point and leave the politics. This is the one card here from a blog the Summary writes off as unusable.",
+   "source": "John Ganz (Unpopular Front), \"False Purposes; Statistical Garbage; To Math or not to Math\" (22 Nov 2026).",
+   "n": 44,
+   "line": "Put a percentage on a prediction and nobody can ever be held to it."
+  },
+  {
+   "id": "2026-11-30#11",
+   "kind": "argument",
+   "group": "Origins",
+   "batch": "2026-11-30",
+   "title": "\"Of all time\" means one lifetime",
+   "format": "Carousel",
+   "hook": "Every \"greatest of all time\" list covers about one lifetime.",
+   "chain": [
+    "Paste's 100 greatest songs ever has exactly one entry from before 1940 — \"Star Dust\", 1927 — and no Gershwin, Berlin, Porter or Kern, no Ellington, no Robert Johnson",
+    "it credits \"My Favorite Things\" to Coltrane, who recorded it, rather than Rodgers and Hammerstein, who wrote it for The Sound of Music, and lists a Thelonious Monk quintet in 1943 that didn't exist",
+    "when Gioia once said an honest songwriting list would have to include Schubert, a Rolling Stone writer was still angry about it years later."
+   ],
+   "turn": "\"Of all time\" means \"since we started paying attention\". A canon is just the memory of whoever happened to be writing it.",
+   "note": "Pull up Paste's actual list before naming its mistakes in a post. Same post as #7.",
+   "source": "Ted Gioia (The Honest Broker), \"Are These the 100 Best Songs of All Time? Really?\" (25 Nov 2026).",
+   "n": 45,
+   "line": "Greatest-ever lists only go back as far as the people writing them remember."
+  },
+  {
+   "id": "2026-12-07#1",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-12-07",
+   "title": "The tuition promise was a 1984 paper",
+   "first": true,
+   "format": "Reel (to camera)",
+   "hook": "Every ed-tech ad you grew up with is selling one number from 1984.",
+   "chain": [
+    "The educational psychologist Benjamin Bloom reported that a child taught one-to-one does better than 98% of a normal classroom, his \"two sigma\" result",
+    "that promise sits under private tuition, coaching centres and every app that called itself \"your personal tutor\"",
+    "Khan Academy and OpenAI rushed out an AI tutor in 2023 on the same idea; in classrooms some kids lost interest the moment it wouldn't just hand over the answers, and Khan Academy's own learning chief said she wasn't seeing the revolution",
+    "Freddie deBoer's point: the number has never held up, and the kids who used the tutor well were mostly the ones already doing well."
+   ],
+   "turn": "Our parents paid for the tutor because someone promised the tutor was the difference. Mostly the difference was us, and whether we wanted it. Indian angle: the tuition-class evening, Kota, the ed-tech boom and bust.",
+   "note": "Only the opening of the post came through, and his actual takedown of Bloom's figure is past it: read the full post, and check the original 1984 study and later re-analyses before any number goes on screen. Keep it kind to parents; the target is the pitch, not them.",
+   "source": "Freddie deBoer, \"The Edu-Optimists, Part III: Sal Khan and the Unkillable Mythology of Bloom's Two Sigma\" (Dec 2026).",
+   "n": 46,
+   "line": "One shaky study sits under the whole promise of private tuition and ed-tech.",
+   "check": true
+  },
+  {
+   "id": "2026-12-07#2",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-12-07",
+   "title": "The saint of the WhatsApp forward",
+   "first": true,
+   "format": "Carousel",
+   "hook": "Your dad's favourite billionaire was the last one who believed being careful was a virtue.",
+   "chain": [
+    "John Ganz reads Warren Buffett as the last great example of Max Weber's \"Protestant ethic\": thrift, patience and restraint, with the fortune as proof of good character rather than something to enjoy",
+    "that's why he was easy to love: he made it look like anyone solid and honest could do it",
+    "the catch: he was also the investor of last resort, rescuing the speculators in every crisis, at a handsome profit",
+    "and the tycoons who came after him don't have a character at all; Ganz says they're people tuned to feedback, forever checking for approval."
+   ],
+   "turn": "Buffett was the middle-class religion in one man: save, wait, don't show off. His quotes still go round every family WhatsApp group. Our generation is watching finfluencers instead, and they're selling the opposite.",
+   "note": "The post is written on Buffett's death: confirm the date and details before posting. Ganz writes from the left and the piece ends on US politics; take the Weber point and leave the rest.",
+   "source": "John Ganz (Unpopular Front), \"The Last Puritan\" (Dec 2026).",
+   "n": 47,
+   "line": "Warren Buffett was the middle-class religion of save, wait and don't show off, in one man."
+  },
+  {
+   "id": "2026-12-07#3",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-12-07",
+   "title": "Every man at the gym is secretly a Mongol",
+   "first": true,
+   "format": "Video carousel",
+   "hook": "Half the men in your gym are listening to Mongolian throat singing. Sam Kriss knows why.",
+   "chain": [
+    "Kriss, writing from a yurt in Kyrgyzstan, says every man he knows has an obsession with nomads",
+    "the fantasy is a freedom with nothing in it: no job, no class, no fixed land, no state that can tax you, because you can just ride off with your herds",
+    "the history is less pretty: nomad states lived off tribute and plunder taken from their settled neighbours",
+    "and he is, of course, there as a tourist on a paid trip, eagle-hunting for visitors."
+   ],
+   "turn": "The Genghis Khan edits and \"sigma\" reels sell the open steppe to men who will be at their desk at nine. The Indian version is the Ladakh bike trip: the nomad fantasy with a return ticket.",
+   "note": "Kriss is half satire: the gym line is a joke, not data. His history leans on the anthropologist Anatoly Khazanov; check that before using it as fact. Needs throat-singing sound and steppe footage.",
+   "source": "Sam Kriss, \"Numb in Central Asia, part 3: The entire earth is our pasture\" (Dec 2026).",
+   "n": 48,
+   "line": "Nomad fantasies sell total freedom to men with desk jobs. India's version is the Ladakh bike trip.",
+   "check": true
+  },
+  {
+   "id": "2026-12-07#4",
+   "kind": "argument",
+   "group": "Behind the research",
+   "batch": "2026-12-07",
+   "title": "Software for an audience of one",
+   "format": "Reel (to camera)",
+   "hook": "AI made coding a hundred times easier. We didn't get a hundred times more great apps. We got recipe apps for one person.",
+   "chain": [
+    "Freddie deBoer's claim: the useful software has all been written, so the flood of new coders has nowhere to go",
+    "Scott Alexander's answer: everyone he knows is coding something just for themselves, his wife a cooking app for her own kind of ADHD, a neighbour a reading app for her son, him a game mod",
+    "the next big software won't come from more coders but from new conditions: Facebook needed friends online, Uber needed smartphones in every pocket."
+   ],
+   "turn": "This page runs on tools like that. The reading list, the idea board, the dig: made for an audience of one, which is me. Show them.",
+   "note": "An argument between two bloggers, not data. Pairs with #17 in the 16 Nov batch and #5 in the 30 Nov batch: the third behind-the-research reel.",
+   "source": "Astral Codex Ten, \"The 'Project Of Software' Has Always Been Complete\" (Dec 2026), answering deBoer's \"The Project of Software Is Complete\".",
+   "n": 49,
+   "line": "AI didn't bring a flood of great apps. It let people build tiny tools just for themselves."
+  },
+  {
+   "id": "2026-12-14#1",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-12-14",
+   "title": "The writer wanted you to hate him",
+   "first": true,
+   "format": "Video carousel",
+   "hook": "David Chase spent six seasons showing you Tony Soprano was weak and childish. You loved him anyway.",
+   "chain": [
+    "Freddie deBoer's point: we root for whoever's eyes the story makes us look through, however hard the writer pushes back",
+    "it happens to the writers too: The Office and Parks and Recreation were both built around unpleasant leads, and both got sanded into lovable within a season or so",
+    "his line between the two types: The Dude is an antihero, Walter White is a villain who happens to be the lead",
+    "the book he says finally got it right is Diana Wynne Jones's Witch Week, a children's novel."
+   ],
+   "turn": "Every time Kabir Singh or Animal comes up, the argument is whether the film approves of him. Wrong question. The camera sits behind his eyes, and that's enough: point of view is a machine for making you love someone. Half the boys who quote these films aren't agreeing with the director. They just watched from the inside.",
+   "note": "Only the first part came through: what Jones actually does in Witch Week is past the cut, so read the full post before using that beat. The Office and Parks and Rec claim is deBoer's; check it against the show-runners' own accounts. Needs clips.",
+   "source": "Freddie deBoer, \"With Witch Week, Diana Wynne Jones Cracked the Unsympathetic Protagonist\" (Dec 2026).",
+   "n": 50,
+   "line": "We root for whoever's eyes we see through, which is why Tony Soprano and Kabir Singh win us over."
+  },
+  {
+   "id": "2026-12-14#2",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-12-14",
+   "title": "A billion people are watching a soap made by a machine",
+   "first": true,
+   "format": "Video carousel",
+   "hook": "On a Chinese bullet train, look over anyone's shoulder. They're all watching the same three-minute soap, and AI made it.",
+   "chain": [
+    "Kevin Kelly, back from his third China trip this year, says almost every screen on the train is playing a micro drama: three-minute episodes, a cliffhanger every time, around 200 episodes a season, all released within a month",
+    "the hit right now is an AI-generated time-travel story: a jeep of soldiers from 2026 lands a thousand years in the past and has to change history",
+    "billions of views",
+    "the format is built like a drip, not a story: you don't finish it, you keep topping it up."
+   ],
+   "turn": "We already know this format. The saas-bahu serial zoomed in on the same shocked face three times before every ad break; that was the prototype. The serial didn't die when we moved to phones. It got shorter, faster, and now it doesn't even need a writer.",
+   "note": "A traveller's notes, not data: check the show's title, the view count and that it really is AI-generated before any of it goes on screen. Check which micro-drama apps are big in India before naming any. Needs clips and the ad-break sting sound.",
+   "source": "Kevin Kelly, \"China Notes\" (Dec 2026).",
+   "n": 51,
+   "line": "China's three-minute AI dramas are the saas-bahu serial, only faster.",
+   "check": true
+  },
+  {
+   "id": "2026-12-14#3",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-12-14",
+   "title": "The day your feed stopped being your friends",
+   "format": "Carousel",
+   "hook": "Your feed used to be your friends, newest first. Then one day a stranger started deciding.",
+   "chain": [
+    "Ted Gioia: the first social feeds were just a timeline, what your friends posted in the order they posted it",
+    "about ten years ago the platforms dropped it for the algorithm, which picks who you see",
+    "strangers moved in, some topics got rewarded and others went quiet",
+    "the people who rose were the ones who knew how to feed it, and what it rewards is insults, gossip and outrage."
+   ],
+   "turn": "If you were a teenager on Facebook around 2012, you remember cousins' wedding albums and FarmVille requests. Boring, and ours. That was the last time the internet was a mohalla. Now it's a mela, and a stranger is holding the mic.",
+   "note": "Gioia is writing a polemic. Check the dates (Facebook and Instagram moved off the plain timeline in different years) before saying \"ten years\". Pairs with #11 in the 16 Nov batch, also Gioia: that one is what the algorithm does to music, this one is what it did to friendship.",
+   "source": "Ted Gioia (The Honest Broker), \"The Algorithm Problem Is Much Worse Than You Think\" (Dec 2026).",
+   "n": 52,
+   "line": "When the algorithm replaced the timeline, the neighbourhood became a fairground."
+  },
+  {
+   "id": "2026-12-14#4",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-12-14",
+   "title": "When everyone is traumatised, nobody is",
+   "format": "Reel (to camera)",
+   "hook": "The word \"trauma\" has been stretched so far that a man who has really been hurt says he no longer knows what it means.",
+   "chain": [
+    "Freddie deBoer, writing about his own grief and illness, says the word now has associations but no definition",
+    "by today's loose standards, he says, almost everyone qualifies",
+    "so the people with real wounds lose the word that was meant to describe them",
+    "psychologists have a name for this drift, \"concept creep\": harm words widening to cover more and more."
+   ],
+   "turn": "Scroll Hinglish therapy reels for ten minutes: toxic, gaslighting, trauma-dump, boundaries. It's a new vocabulary for feelings our parents had no words for, which is good. But a word that fits everything stops holding anything.",
+   "note": "This is a raw personal essay, not an argument piece: borrow the point, never make him the joke, and keep the card kind to people in therapy. \"Concept creep\" is Nick Haslam's term (2016); check before citing. Sits near #5 in the 16 Nov batch (the therapy voice), but that card was about posters, this one is about the word itself.",
+   "source": "Freddie deBoer, \"This, My Unsanctioned Anger, My Unauthorized Grief\" (Dec 2026).",
+   "n": 53,
+   "line": "The word has stretched so far that people with real wounds have lost it."
+  },
+  {
+   "id": "2026-12-14#5",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-12-14",
+   "title": "The trip that was supposed to change you",
+   "first": true,
+   "format": "Reel (to camera)",
+   "hook": "A man who has been to forty countries says travel taught him nothing.",
+   "chain": [
+    "Scott Alexander has lived in Ireland and Japan and visited forty countries, and says he learned more about how people differ from books and films than from wandering foreign streets",
+    "he now suspects a lot of the travel gospel is class signalling",
+    "his one exception: medical missions to Haiti, where seeing poverty hit harder than any amount of reading had."
+   ],
+   "turn": "For our parents, proof you'd made it was a car and a flat. For us it's the Europe album and the Bali reel, with that quote about travel being the only thing you buy that makes you richer. But the trip that taught him something was the one that wasn't a holiday. Most of us don't need a flight for that.",
+   "note": "One blogger's opinion, written fast for a post-a-day challenge. Use his phrasing for poor countries carefully, or not at all. Keep the turn on us, not on people who love travel.",
+   "source": "Astral Codex Ten, \"Three Experiences I Didn't Learn Anything From\" (Dec 2026).",
+   "n": 54,
+   "line": "Travel is often a status badge, and most of us don't need a flight to learn what it promises."
+  },
+  {
+   "id": "2026-12-21#1",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-12-21",
+   "title": "Tony Soprano was bad at his job",
+   "first": true,
+   "format": "Video carousel",
+   "hook": "Millions of men watch Tony Soprano edits to learn how to be ruthless. The show spent six seasons telling them he was a mess.",
+   "chain": [
+    "Freddie deBoer: the popular reading is that Tony is competent but cruel, the man who gets what he wants",
+    "the show says the opposite: he's insecure, needy, easily played, can't wait for anything or take criticism",
+    "his cruelty isn't the price of his success, it's the reason he keeps failing",
+    "deBoer's point is that fans want the myth, because a destroyer who's at least clever feels safer than one who's just lost",
+    "the quiet counterweight is Furio, the imported enforcer, who has the self-control Tony never does."
+   ],
+   "turn": "Scroll any \"sigma\" edit page: Tony, Thomas Shelby, Rocky Bhai, slow motion, a phonk track. The edit cuts out every scene where the man falls apart. We aren't copying the character. We're copying the trailer of him someone else cut.",
+   "note": "Only the first part came through: what deBoer actually says about Furio is past the cut, so read the full post before using that beat. Sits next to #1 in the 14 Dec batch (also deBoer, also Tony): that one was about point of view making you love him, this one is about fans editing him into someone he isn't. Make only one of the two first. Needs clips; check Rocky Bhai edits are as common as assumed before naming him.",
+   "source": "Freddie deBoer, \"Furio Giunta as Repudiation of Sopranos Fans\" (Dec 2026).",
+   "n": 55,
+   "line": "\"Sigma\" edits cut out every scene where he falls apart, so men copy a trailer, not the character."
+  },
+  {
+   "id": "2026-12-21#2",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-12-21",
+   "title": "The house built by the son who isn't there",
+   "first": true,
+   "format": "Reel (to camera)",
+   "hook": "In one small town in Tajikistan, you can tell which family has a son abroad by the tiles on the wall.",
+   "chain": [
+    "Sam Kriss, travelling through Dusti in southern Tajikistan: blank mud-brick streets, then a burst of shiny marble-effect tiling where a son went to Russia and sent money home",
+    "a huge share of the country's income is money sent home by people working elsewhere, more than almost anywhere on earth",
+    "the houses are the only loud thing in a quiet town",
+    "his line, roughly: if he'd grown up there, he'd leave too."
+   ],
+   "turn": "We have whole towns like this. Kerala's Gulf houses, built for families who see the owner a month a year. Punjab's rooftops with water tanks shaped like aeroplanes. The house is a letter home from a son who isn't in it. Most of us know someone who built one, or are the someone.",
+   "note": "Kriss gives the remittance share as 58% of GDP; World Bank figures in recent years sit lower (around half), so check before putting a number on screen. Check the Punjab aeroplane-tank detail and pick one real Kerala or Punjab town to film or show. The rest of his post is about faith and Islam: leave all of that out.",
+   "source": "Sam Kriss, \"Numb in Central Asia, part 4: Every eye is his\" (Dec 2026).",
+   "n": 56,
+   "line": "Flashy homes in quiet towns, from Tajikistan to Kerala, are letters from sons working abroad.",
+   "check": true
+  },
+  {
+   "id": "2026-12-21#3",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-12-21",
+   "title": "The fee hasn't moved since 1985",
+   "format": "Reel (to camera)",
+   "hook": "An opera singer quit at 43. Not because he lost his voice. Because he did the maths.",
+   "chain": [
+    "Andrew Potter, writing in Opera Wire: the contracts he signed in his forties often paid less, in raw numbers, than his teachers' contracts in the 1980s",
+    "flights, lessons, coaching, insurance and rent in opera cities all tripled",
+    "the fee at the top of the page stood still for decades",
+    "he ran the sum every year for sixteen years, hoping it would change. It didn't."
+   ],
+   "turn": "Every Indian parent who said \"art is fine as a hobby\" was doing the same sum, just faster. It wasn't snobbery. It was arithmetic. The question for us isn't whether they were right. It's who keeps the fee flat, and why we still blame the kid who sings.",
+   "note": "Only Gioia's short excerpt came through: read Potter's full piece before using any detail. One man's account; check whether it holds across opera before generalising. Pairs loosely with #16 in the 16 Nov batch (\"But what will you get from it?\"), which was about the question, not the money.",
+   "source": "Andrew Potter, \"Why I'm Retiring from Staged Opera at Age 43\" (Opera Wire, Sep 2026), found via Ted Gioia's \"My 16 Favorite Online Articles of 2026\" (The Honest Broker, Dec 2026).",
+   "n": 57,
+   "line": "An opera singer quit over the maths, the same maths behind \"art is fine as a hobby\"."
+  },
+  {
+   "id": "2026-12-21#4",
+   "kind": "argument",
+   "group": "Origins",
+   "batch": "2026-12-21",
+   "title": "Which West?",
+   "first": true,
+   "format": "Carousel",
+   "hook": "\"Western culture is ruining our kids.\" Fair enough. But where exactly is the West?",
+   "chain": [
+    "Bret Devereaux (ACOUP): the label keeps moving",
+    "people called themselves Romans, then Christendom, then Europeans, then, for the colonies, \"white civilisation\", politely renamed \"western civilisation\"",
+    "western civ courses begin in Egypt and Mesopotamia, places the word now leaves out",
+    "Ethiopia has been Christian since the fourth century and still isn't counted",
+    "his honest version is one family descended from the first farmers and states of West Asia, which takes in Iran and the Middle East; India, he notes, built states of its own."
+   ],
+   "turn": "So \"western\" was never a place. It's a club with a moving door, drawn mostly to keep someone out. When we say it at the dinner table, we're borrowing a line someone else drew, and for most of its history we were on the other side of it.",
+   "note": "A historian's loose blog musing, not a paper: keep the Rome → Christendom → Europe → white → western chain as his framing. Check the Ethiopia date (Aksum's conversion, fourth century) and keep the turn light on politics.",
+   "source": "ACOUP, \"Fireside Friday, December 11, 2026 (On 'Western Civilization')\" (Dec 2026).",
+   "n": 58,
+   "line": "\"The West\" was never a place, just a club that keeps changing who it leaves out."
+  },
+  {
+   "id": "cue#wikipedia-keeps-a-list-of-its-own-strangest-articles",
+   "kind": "spark",
+   "group": "Rabbit hole",
+   "batch": "2026-11-30",
+   "title": "Wikipedia keeps a list of its own strangest articles",
+   "fact": "Thousands of real entries, sorted by subject: a whole year of cues in one place.",
+   "topics": [
+    "Internet history and culture"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:Unusual_articles",
+   "n": 59,
+   "line": "A real list of thousands of odd entries, so a year of ideas in one place."
+  },
+  {
+   "id": "cue#lost-media",
+   "kind": "spark",
+   "group": "Rabbit hole",
+   "batch": "2026-11-30",
+   "title": "Lost media",
+   "fact": "Whole communities hunt for films, adverts, shows and games that simply vanished.",
+   "topics": [
+    "Cinema",
+    "Internet history and culture"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lost_media",
+   "n": 60,
+   "line": "Whole communities hunt for films, adverts and shows that simply vanished."
+  },
+  {
+   "id": "cue#numbers-stations",
+   "kind": "spark",
+   "group": "Rabbit hole",
+   "batch": "2026-11-30",
+   "title": "Numbers stations",
+   "fact": "Shortwave radio stations that read out strings of numbers, one opening with an English folk tune, \"The Lincolnshire Poacher\".",
+   "topics": [
+    "Tech",
+    "Hardware",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Numbers_station",
+   "n": 61,
+   "line": "Mysterious radio stations that read out strings of numbers."
+  },
+  {
+   "id": "cue#the-library-of-babel-website",
+   "kind": "spark",
+   "group": "Rabbit hole",
+   "batch": "2026-11-30",
+   "title": "The Library of Babel website",
+   "fact": "Every page that could ever be written already exists there, Borges' story made real.",
+   "topics": [
+    "Literature",
+    "Maths",
+    "Fiction"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel_(website)",
+   "n": 62,
+   "line": "Borges' story made real: a site holding every page that could ever be written."
+  },
+  {
+   "id": "cue#esoteric-programming-languages",
+   "kind": "spark",
+   "group": "Rabbit hole",
+   "batch": "2026-11-30",
+   "title": "Esoteric programming languages",
+   "fact": "Real coding languages where the programs read like Shakespeare plays or cooking recipes.",
+   "topics": [
+    "Computers",
+    "Literature"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Esoteric_programming_language",
+   "n": 63,
+   "line": "Working code that reads like Shakespeare or a recipe."
+  },
+  {
+   "id": "cue#kowloon-walled-city",
+   "kind": "spark",
+   "group": "Rabbit hole",
+   "batch": "2026-11-30",
+   "title": "Kowloon Walled City",
+   "fact": "Tens of thousands of people in one city block that no government ran, until it was demolished.",
+   "topics": [
+    "Architecture",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City",
+   "n": 64,
+   "line": "Tens of thousands of people in one city block that no government ran."
+  },
+  {
+   "id": "cue#ruth-belville-sold-london-the-time",
+   "kind": "spark",
+   "group": "Life",
+   "batch": "2026-11-30",
+   "title": "Ruth Belville sold London the time",
+   "fact": "Until 1940 she carried a watch set at Greenwich to her customers every week.",
+   "topics": [
+    "People",
+    "Tech",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ruth_Belville",
+   "n": 65,
+   "line": "Until 1940 she carried an accurate watch to paying customers every week."
+  },
+  {
+   "id": "cue#violet-jessop",
+   "kind": "spark",
+   "group": "Life",
+   "batch": "2026-11-30",
+   "title": "Violet Jessop",
+   "fact": "She was aboard the Olympic when it crashed, survived the Titanic, then survived the Britannic.",
+   "topics": [
+    "People",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Violet_Jessop",
+   "n": 66,
+   "line": "She was aboard for the Olympic's crash, the Titanic and the Britannic, and survived all three."
+  },
+  {
+   "id": "cue#sixto-rodriguez",
+   "kind": "spark",
+   "group": "Life",
+   "batch": "2026-11-30",
+   "title": "Sixto Rodriguez",
+   "fact": "He flopped in America and became bigger than the Stones in South Africa, without knowing it for decades.",
+   "topics": [
+    "Music",
+    "People"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sixto_Rodriguez",
+   "n": 67,
+   "line": "A flop in America and a superstar in South Africa, and he didn't know for decades."
+  },
+  {
+   "id": "cue#diogenes",
+   "kind": "spark",
+   "group": "Life",
+   "batch": "2026-11-30",
+   "title": "Diogenes",
+   "fact": "Plato defined man as a \"featherless biped\", so Diogenes brought him a plucked chicken.",
+   "topics": [
+    "Philosophy",
+    "People"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diogenes",
+   "n": 68,
+   "line": "Plato called man a \"featherless biped\", so he turned up with a plucked chicken."
+  },
+  {
+   "id": "cue#sarah-winchester-s-house",
+   "kind": "spark",
+   "group": "Life",
+   "batch": "2026-11-30",
+   "title": "Sarah Winchester's house",
+   "fact": "A mansion built nonstop for decades, with staircases that lead into the ceiling.",
+   "topics": [
+    "Architecture",
+    "People"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Winchester_Mystery_House",
+   "n": 69,
+   "line": "A mansion built for decades, with stairs that lead into the ceiling."
+  },
+  {
+   "id": "cue#hilma-af-klint",
+   "kind": "spark",
+   "group": "Life",
+   "batch": "2026-11-30",
+   "title": "Hilma af Klint",
+   "fact": "She painted abstract art before Kandinsky, then ordered it hidden until twenty years after her death.",
+   "topics": [
+    "Design",
+    "People"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hilma_af_Klint",
+   "n": 70,
+   "line": "She painted abstract art before Kandinsky, then had it hidden until 20 years after her death."
+  },
+  {
+   "id": "cue#a-volcano-wrote-frankenstein",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-11-30",
+   "title": "A volcano wrote Frankenstein",
+   "fact": "Tambora's eruption cancelled summer in 1816, trapping Mary Shelley indoors at Lake Geneva.",
+   "topics": [
+    "Fiction",
+    "Literature",
+    "Physics"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+   "n": 71,
+   "line": "An eruption cancelled the summer of 1816 and trapped Mary Shelley indoors."
+  },
+  {
+   "id": "cue#rubber-ducks-mapped-the-oceans",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-11-30",
+   "title": "Rubber ducks mapped the oceans",
+   "fact": "A shipping container of bath toys lost in 1992 became an ocean-current experiment.",
+   "topics": [
+    "Physics",
+    "Brands"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Friendly_Floatees_spill",
+   "n": 72,
+   "line": "Bath toys lost at sea in 1992 showed scientists how currents move."
+  },
+  {
+   "id": "cue#the-matrix-code-is-sushi",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-11-30",
+   "title": "The Matrix code is sushi",
+   "fact": "The falling green characters were scanned from Japanese cookbooks.",
+   "topics": [
+    "Cinema",
+    "Design"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Matrix_digital_rain",
+   "n": 73,
+   "line": "The falling green characters were scanned from Japanese cookbooks."
+  },
+  {
+   "id": "cue#teen-spirit-was-a-deodorant",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-11-30",
+   "title": "Teen Spirit was a deodorant",
+   "fact": "Kurt Cobain thought the graffiti about him was deep. It was about the deodorant his girlfriend wore.",
+   "topics": [
+    "Music",
+    "Brands"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
+   "n": 74,
+   "line": "Kurt Cobain took graffiti about his girlfriend's deodorant for something deep."
+  },
+  {
+   "id": "cue#tolkien-and-the-somme",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-11-30",
+   "title": "Tolkien and the Somme",
+   "fact": "Middle-earth's Dead Marshes come from a man who survived the trenches.",
+   "topics": [
+    "Literature",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+   "n": 75,
+   "line": "The Dead Marshes come from a man who survived the trenches."
+  },
+  {
+   "id": "cue#saturn-has-a-death-star",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-11-30",
+   "title": "Saturn has a Death Star",
+   "fact": "The moon Mimas looks exactly like it, and nobody had photographed it when Star Wars came out.",
+   "topics": [
+    "Physics",
+    "Cinema"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mimas_(moon)",
+   "n": 76,
+   "line": "Its moon Mimas looks just like it, but wasn't photographed until after Star Wars."
+  },
+  {
+   "id": "cue#natalie-portman-s-erd-s-bacon-number",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-11-30",
+   "title": "Natalie Portman's Erdős–Bacon number",
+   "fact": "She is a few steps from Kevin Bacon and a few from the most prolific mathematician ever.",
+   "topics": [
+    "Maths",
+    "Cinema"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Bacon_number",
+   "n": 77,
+   "line": "She's a few steps from both Kevin Bacon and a legendary mathematician."
+  },
+  {
+   "id": "cue#robot-means-forced-labour",
+   "kind": "spark",
+   "group": "Origin",
+   "batch": "2026-11-30",
+   "title": "\"Robot\" means forced labour",
+   "fact": "It came from a 1920 Czech play, and the writer's brother came up with the word.",
+   "topics": [
+    "Literature",
+    "Tech"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/R.U.R.",
+   "n": 78,
+   "line": "The word comes from a 1920 Czech play."
+  },
+  {
+   "id": "cue#dr-seuss-gave-us-nerd",
+   "kind": "spark",
+   "group": "Origin",
+   "batch": "2026-11-30",
+   "title": "Dr Seuss gave us \"nerd\"",
+   "fact": "It first appears as a creature in If I Ran the Zoo (1950).",
+   "topics": [
+    "Literature",
+    "Internet history and culture"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nerd",
+   "n": 79,
+   "line": "It first appeared as a creature in one of his books, in 1950."
+  },
+  {
+   "id": "cue#bluetooth-is-a-viking-king",
+   "kind": "spark",
+   "group": "Origin",
+   "batch": "2026-11-30",
+   "title": "Bluetooth is a Viking king",
+   "fact": "Harald Bluetooth united Denmark, and the logo is his initials in runes.",
+   "topics": [
+    "Tech",
+    "History",
+    "Brands"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bluetooth",
+   "n": 80,
+   "line": "It's named after Harald Bluetooth, and the logo is his initials in runes."
+  },
+  {
+   "id": "cue#the-hashtag-was-one-man-s-suggestion",
+   "kind": "spark",
+   "group": "Origin",
+   "batch": "2026-11-30",
+   "title": "The hashtag was one man's suggestion",
+   "fact": "Chris Messina proposed it in 2007, and Twitter said no at first.",
+   "topics": [
+    "Internet history and culture"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hashtag",
+   "n": 81,
+   "line": "He proposed it in 2007 and Twitter said no at first."
+  },
+  {
+   "id": "cue#the-boss-key",
+   "kind": "spark",
+   "group": "Origin",
+   "batch": "2026-11-30",
+   "title": "The boss key",
+   "fact": "Old games came with one button that swapped the game for a fake spreadsheet.",
+   "topics": [
+    "Games",
+    "Computers"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boss_key",
+   "n": 82,
+   "line": "Old games had a button that hid them behind a fake spreadsheet."
+  },
+  {
+   "id": "cue#the-tie-came-from-croatian-soldiers",
+   "kind": "spark",
+   "group": "Origin",
+   "batch": "2026-11-30",
+   "title": "The tie came from Croatian soldiers",
+   "fact": "The French copied mercenaries' neck scarves, and \"cravat\" means Croat.",
+   "topics": [
+    "Fashion",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Necktie",
+   "n": 83,
+   "line": "The French copied their neck scarves, and \"cravat\" means Croat."
+  },
+  {
+   "id": "cue#michelin-stars-were-a-tyre-ad",
+   "kind": "spark",
+   "group": "Origin",
+   "batch": "2026-11-30",
+   "title": "Michelin stars were a tyre ad",
+   "fact": "A tyre company made a guide so people would drive further and wear out tyres.",
+   "topics": [
+    "Brands",
+    "Ads"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Michelin_Guide",
+   "n": 84,
+   "line": "The guide existed to make people drive more and wear out their tyres."
+  },
+  {
+   "id": "cue#the-cupertino-effect",
+   "kind": "spark",
+   "group": "Accident",
+   "batch": "2026-11-30",
+   "title": "The Cupertino effect",
+   "fact": "Spell-checkers kept turning \"cooperation\" into \"Cupertino\", even in official documents.",
+   "topics": [
+    "Computers",
+    "Tech"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cupertino_effect",
+   "n": 85,
+   "line": "Spell-checkers kept changing \"cooperation\" to \"Cupertino\", even in official papers."
+  },
+  {
+   "id": "cue#the-scunthorpe-problem",
+   "kind": "spark",
+   "group": "Accident",
+   "batch": "2026-11-30",
+   "title": "The Scunthorpe problem",
+   "fact": "Swear filters block a whole English town because of the letters in its name.",
+   "topics": [
+    "Internet history and culture"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Scunthorpe_problem",
+   "n": 86,
+   "line": "Swear filters block a whole town because of the letters in its name."
+  },
+  {
+   "id": "cue#agloe-the-fake-town-that-became-real",
+   "kind": "spark",
+   "group": "Accident",
+   "batch": "2026-11-30",
+   "title": "Agloe, the fake town that became real",
+   "fact": "Mapmakers invented it to catch copycats, then someone built a shop there.",
+   "topics": [
+    "Design",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+   "n": 87,
+   "line": "Mapmakers drew it to catch copycats, then someone opened a shop there."
+  },
+  {
+   "id": "cue#maidstone-kept-the-real-fight",
+   "kind": "spark",
+   "group": "Accident",
+   "batch": "2026-11-30",
+   "title": "Maidstone kept the real fight",
+   "fact": "Rip Torn hit Norman Mailer with a hammer on set, and it stayed in the film.",
+   "topics": [
+    "Cinema"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maidstone_(film)",
+   "n": 88,
+   "line": "Rip Torn hit Norman Mailer with a hammer on set, and it stayed in the film."
+  },
+  {
+   "id": "cue#mario-has-a-moustache-because-of-pixels",
+   "kind": "spark",
+   "group": "Accident",
+   "batch": "2026-11-30",
+   "title": "Mario has a moustache because of pixels",
+   "fact": "A mouth was too hard to draw at that size, and the cap saved animating hair.",
+   "topics": [
+    "Games",
+    "Design"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mario",
+   "n": 89,
+   "line": "A mouth was too hard to draw with so few pixels."
+  },
+  {
+   "id": "cue#vikings-never-wore-horned-helmets",
+   "kind": "spark",
+   "group": "Flip",
+   "batch": "2026-11-30",
+   "title": "Vikings never wore horned helmets",
+   "fact": "The horns come from 1800s Wagner opera costumes.",
+   "topics": [
+    "History",
+    "Fashion",
+    "Music"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horned_helmet",
+   "n": 90,
+   "line": "The horns come from 1800s opera costumes."
+  },
+  {
+   "id": "cue#marie-antoinette-never-said-let-them-eat-cake",
+   "kind": "spark",
+   "group": "Flip",
+   "batch": "2026-11-30",
+   "title": "Marie Antoinette never said \"let them eat cake\"",
+   "fact": "Rousseau wrote the line when she was a child.",
+   "topics": [
+    "History",
+    "Literature"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Let_them_eat_cake",
+   "n": 91,
+   "line": "Rousseau wrote the line when she was a child."
+  },
+  {
+   "id": "cue#the-chinese-word-for-crisis-doesn-t-mean-danger-plus-opportu",
+   "kind": "spark",
+   "group": "Flip",
+   "batch": "2026-11-30",
+   "title": "The Chinese word for \"crisis\" doesn't mean danger plus opportunity",
+   "fact": "That's a Western speech line, not Chinese.",
+   "topics": [
+    "Philosophy",
+    "Psychology"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chinese_word_for_%22crisis%22",
+   "n": 92,
+   "line": "That's a line from Western speeches, not from Chinese."
+  },
+  {
+   "id": "cue#the-stanford-prison-experiment-was-coached",
+   "kind": "spark",
+   "group": "Flip",
+   "batch": "2026-11-30",
+   "title": "The Stanford prison experiment was coached",
+   "fact": "The cruel guards were told how to act.",
+   "topics": [
+    "Psychology"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
+   "n": 93,
+   "line": "The cruel guards were told how to act."
+  },
+  {
+   "id": "cue#sos-doesn-t-stand-for-anything",
+   "kind": "spark",
+   "group": "Flip",
+   "batch": "2026-11-30",
+   "title": "SOS doesn't stand for anything",
+   "fact": "It was picked because it's easy to tap in Morse; \"Save Our Souls\" came later.",
+   "topics": [
+    "Hardware",
+    "Tech"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SOS",
+   "n": 94,
+   "line": "It was picked because it's easy to tap in Morse."
+  },
+  {
+   "id": "cue#the-war-of-the-worlds-panic-was-mostly-made-up",
+   "kind": "spark",
+   "group": "Flip",
+   "batch": "2026-11-30",
+   "title": "The War of the Worlds panic was mostly made up",
+   "fact": "Newspapers losing ad money to radio blew it up.",
+   "topics": [
+    "Fiction",
+    "Cultural events",
+    "Ads"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)",
+   "n": 95,
+   "line": "Newspapers losing ad money to radio blew it up."
+  },
+  {
+   "id": "cue#marlboro-was-a-women-s-cigarette",
+   "kind": "spark",
+   "group": "Flip",
+   "batch": "2026-11-30",
+   "title": "Marlboro was a women's cigarette",
+   "fact": "The cowboy was a rebrand.",
+   "topics": [
+    "Brands",
+    "Ads",
+    "Fashion"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marlboro_(cigarette)",
+   "n": 96,
+   "line": "The cowboy was a rebrand."
+  },
+  {
+   "id": "cue#the-dublin-whiskey-fire",
+   "kind": "spark",
+   "group": "Event",
+   "batch": "2026-11-30",
+   "title": "The Dublin whiskey fire",
+   "fact": "In 1875 people died from drinking the whiskey running down the streets, not from the fire.",
+   "topics": [
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dublin_whiskey_fire",
+   "n": 97,
+   "line": "In 1875 people died from drinking whiskey off the street, not from the flames."
+  },
+  {
+   "id": "cue#the-rite-of-spring-caused-a-riot",
+   "kind": "spark",
+   "group": "Event",
+   "batch": "2026-11-30",
+   "title": "The Rite of Spring caused a riot",
+   "fact": "Paris, 1913: a ballet premiere turned into a brawl.",
+   "topics": [
+    "Music",
+    "Cultural events"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+   "n": 98,
+   "line": "A 1913 ballet premiere in Paris turned into a brawl."
+  },
+  {
+   "id": "cue#the-1904-olympic-marathon",
+   "kind": "spark",
+   "group": "Event",
+   "batch": "2026-11-30",
+   "title": "The 1904 Olympic marathon",
+   "fact": "The winner was dosed with strychnine mid-race, and one runner rode part of the course in a car.",
+   "topics": [
+    "Cultural events",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+   "n": 99,
+   "line": "The winner was dosed with strychnine, and another runner did part of it by car."
+  },
+  {
+   "id": "cue#it-rained-meat-in-kentucky",
+   "kind": "spark",
+   "group": "Event",
+   "batch": "2026-11-30",
+   "title": "It rained meat in Kentucky",
+   "fact": "1876, a clear sky, and chunks of meat fell on a farm.",
+   "topics": [
+    "Physics",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kentucky_meat_shower",
+   "n": 100,
+   "line": "In 1876 chunks of meat fell from a clear sky."
+  },
+  {
+   "id": "cue#disco-demolition-night",
+   "kind": "spark",
+   "group": "Event",
+   "batch": "2026-11-30",
+   "title": "Disco Demolition Night",
+   "fact": "A 1979 baseball promotion blew up disco records on the pitch, and the crowd rioted.",
+   "topics": [
+    "Music",
+    "Cultural events"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Disco_Demolition_Night",
+   "n": 101,
+   "line": "A baseball stunt blew up disco records and the crowd rioted."
+  },
+  {
+   "id": "cue#the-jumping-frenchmen-of-maine",
+   "kind": "spark",
+   "group": "Event",
+   "batch": "2026-11-30",
+   "title": "The Jumping Frenchmen of Maine",
+   "fact": "Lumberjacks who leapt and obeyed any order shouted at them.",
+   "topics": [
+    "Psychology",
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jumping_Frenchmen_of_Maine",
+   "n": 102,
+   "line": "Lumberjacks who leapt and obeyed any order shouted at them."
+  },
+  {
+   "id": "cue#onfim-s-homework",
+   "kind": "spark",
+   "group": "Object",
+   "batch": "2026-11-30",
+   "title": "Onfim's homework",
+   "fact": "A boy in medieval Novgorod doodled himself as a warrior on birch bark, and it survived 700 years.",
+   "topics": [
+    "History",
+    "Design"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Onfim",
+   "n": 103,
+   "line": "A medieval boy's doodles of himself as a warrior, still here 700 years later."
+  },
+  {
+   "id": "cue#the-doomsday-clock",
+   "kind": "spark",
+   "group": "Object",
+   "batch": "2026-11-30",
+   "title": "The Doomsday Clock",
+   "fact": "An artist, Martyl, drew it for a magazine cover and set it at seven minutes to midnight because it looked good.",
+   "topics": [
+    "Design",
+    "Physics"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Doomsday_Clock",
+   "n": 104,
+   "line": "An artist set it at seven minutes to midnight because it looked good."
+  },
+  {
+   "id": "cue#the-dreamachine",
+   "kind": "spark",
+   "group": "Object",
+   "batch": "2026-11-30",
+   "title": "The Dreamachine",
+   "fact": "A lamp on a record player, made to be watched with your eyes shut.",
+   "topics": [
+    "Psychology",
+    "Design"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dreamachine",
+   "n": 105,
+   "line": "A lamp on a record player, made to be watched with your eyes shut."
+  },
+  {
+   "id": "cue#lenna",
+   "kind": "spark",
+   "group": "Object",
+   "batch": "2026-11-30",
+   "title": "Lenna",
+   "fact": "The test image behind decades of image technology was a scan from a 1972 magazine centrefold.",
+   "topics": [
+    "Computers",
+    "Internet history and culture"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lenna",
+   "n": 106,
+   "line": "Decades of image technology were tested on a scan from a magazine centrefold."
+  },
+  {
+   "id": "cue#silbannacus",
+   "kind": "spark",
+   "group": "Object",
+   "batch": "2026-11-30",
+   "title": "Silbannacus",
+   "fact": "A Roman emperor history forgot completely, until two coins turned up.",
+   "topics": [
+    "History"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Silbannacus",
+   "n": 107,
+   "line": "A Roman emperor known only from two coins."
+  },
+  {
+   "id": "cue#it-s-toasted",
+   "kind": "spark",
+   "group": "Object",
+   "batch": "2026-11-30",
+   "title": "\"It's toasted.\"",
+   "fact": "Lucky Strike's famous claim was true of every cigarette.",
+   "topics": [
+    "Ads",
+    "Brands"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lucky_Strike",
+   "n": 108,
+   "line": "Lucky Strike's famous claim was true of every cigarette."
+  },
+  {
+   "id": "cue#the-film-you-rewatch-when-you-re-low",
+   "kind": "spark",
+   "group": "Personal",
+   "batch": "2026-11-30",
+   "title": "The film you rewatch when you're low",
+   "fact": "and what it says that you can't.",
+   "topics": [
+    "Cinema",
+    "Personal essays and poems"
+   ],
+   "n": 109,
+   "line": "What it says that you can't."
+  },
+  {
+   "id": "cue#the-first-thing-you-ever-made-on-a-computer",
+   "kind": "spark",
+   "group": "Personal",
+   "batch": "2026-11-30",
+   "title": "The first thing you ever made on a computer",
+   "topics": [
+    "Computers",
+    "Personal essays and poems"
+   ],
+   "n": 110,
+   "line": "Where making things started for you."
+  },
+  {
+   "id": "cue#a-word-only-your-family-uses",
+   "kind": "spark",
+   "group": "Personal",
+   "batch": "2026-11-30",
+   "title": "A word only your family uses",
+   "topics": [
+    "Literature",
+    "Personal essays and poems"
+   ],
+   "n": 111,
+   "line": "A private language, and the story behind it."
+  },
+  {
+   "id": "cue#the-game-you-were-best-at",
+   "kind": "spark",
+   "group": "Personal",
+   "batch": "2026-11-30",
+   "title": "The game you were best at",
+   "fact": "and what it taught you about yourself.",
+   "topics": [
+    "Games",
+    "Personal essays and poems"
+   ],
+   "n": 112,
+   "line": "What it taught you about yourself."
+  },
+  {
+   "id": "cue#a-building-from-your-childhood-that-s-gone",
+   "kind": "spark",
+   "group": "Personal",
+   "batch": "2026-11-30",
+   "title": "A building from your childhood that's gone",
+   "topics": [
+    "Architecture",
+    "Personal essays and poems"
+   ],
+   "n": 113,
+   "line": "A place that now only exists in memory."
+  },
+  {
+   "id": "cue#a-short-story-told-only-through-open-windows-on-a-desktop",
+   "kind": "spark",
+   "group": "Personal",
+   "batch": "2026-11-30",
+   "title": "A short story told only through open windows on a desktop",
+   "fact": "the Mac-window format as fiction.",
+   "topics": [
+    "Fiction",
+    "Personal essays and poems"
+   ],
+   "n": 114,
+   "line": "Short fiction where the screen is the narrator."
+  },
+  {
+   "id": "made#a1",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "The Terminator's vision is Apple II code",
+   "fact": "The red readout scrolling in the T-800's eye in The Terminator (1984) is real 6502 assembly code for the Apple II home computer. People who've traced it match parts to listings in Nibble, a hobbyist magazine, and parts to Apple's DOS 3.3.",
+   "turn": "It's the closest twin to the sushi cue. The killing machine from 2029 is running code from a hobbyist magazine. The same chip family ran the Apple II, the NES and Bender in Futurama.",
+   "threads": "What screen code in other films really says. Hackers have decoded plenty; it's often a joke or someone's real program.",
+   "note": "The exact Nibble issue (said to be September 1984) rests on one analysis.",
+   "topics": [
+    "Cinema",
+    "Computers"
+   ],
+   "url": "https://hackaday.com/2024/04/15/analyzing-the-code-from-the-terminators-hud/",
+   "source": "hackaday.com",
+   "n": 115,
+   "line": "The text scrolling in its eye is real home computer code from the time."
+  },
+  {
+   "id": "made#a2",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "Arrival's alien language started on a kitchen table",
+   "fact": "Production designer Patrice Vermette's wife, the artist Martine Bertrand, offered to sketch ideas for the heptapod writing. The next morning there were inky circles on the kitchen table. Vermette's team turned them into a dictionary of about 100 symbols, 71 of them used in the film.",
+   "turn": "The sushi story's household beat again. A designer's wife solves the film's hardest design problem at home.",
+   "threads": "Stephen Wolfram's son Christopher reportedly wrote code to analyse the symbols for the film (check). A family on the art side, a family on the maths side.",
+   "note": "Credit is shared. She made the look; the team built the system.",
+   "topics": [
+    "Cinema",
+    "Design",
+    "Literature"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Heptapod_languages",
+   "source": "Wikipedia",
+   "n": 116,
+   "line": "The designer's wife sketched it at home and left inky circles on the table."
+  },
+  {
+   "id": "made#a3",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "Dr McCoy's scalpels are salt shakers",
+   "fact": "Star Trek's prop master bought futuristic Danish salt shakers to dress a dinner scene in the first episode. Roddenberry said they'd do better as McCoy's surgical instruments.",
+   "turn": "The 23rd century's medical kit came from a homeware shop.",
+   "threads": "The whole Star Trek prop cupboard: a show with no money building the future out of 1960s department stores.",
+   "note": "Only the two scalpels were real shakers; the rest were made to match. The famous handheld scanner is nicknamed the \"salt shaker\" but wasn't one.",
+   "topics": [
+    "Cinema",
+    "Design"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Tricorder",
+   "source": "Wikipedia",
+   "n": 117,
+   "line": "They were bought to dress a Star Trek dinner scene."
+  },
+  {
+   "id": "made#a4",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "The Daleks were pitched with a pepper pot",
+   "fact": "At a lunch meeting, designer Raymond Cusick slid a pepper pot across the table to show the prop builder how a Dalek should move: smoothly, with no visible legs.",
+   "turn": "Britain's most feared alien was explained with a pepper pot at lunch.",
+   "threads": "Cusick left the BBC unhappy with how little credit he got while the Daleks made a fortune. A good story about who gets paid for a design.",
+   "note": "It's a myth that the design came from a pepper pot; the pot was a demonstration of the movement. Cusick himself said it might have been the salt. That honesty makes it better.",
+   "topics": [
+    "Cinema",
+    "Design"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Daleks",
+   "source": "Wikipedia",
+   "n": 118,
+   "line": "The designer slid one across a lunch table to show how they should move."
+  },
+  {
+   "id": "made#a5",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "The TARDIS is a house key",
+   "fact": "Brian Hodgson of the BBC Radiophonic Workshop scraped his mother's house key down the bass strings of a gutted piano, then slowed and reversed the recording. That's the TARDIS arriving.",
+   "turn": "A time machine's sound is a key to a house in England.",
+   "threads": "The Radiophonic Workshop as a whole: Delia Derbyshire, the Doctor Who theme, lampshades played as instruments. A whole studio making the future from junk.",
+   "note": "Front door or back door depends on the source.",
+   "topics": [
+    "Cinema",
+    "Music"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Brian_Hodgson",
+   "source": "Wikipedia",
+   "n": 119,
+   "line": "Its sound is a key scraped down piano strings."
+  },
+  {
+   "id": "made#a6",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "Godzilla is a double bass",
+   "fact": "Animal recordings didn't work, so composer Akira Ifukube had a leather glove coated in pine resin dragged along the lowest string of a double bass, then slowed it down.",
+   "turn": "The monster born from the atomic bomb has the voice of an orchestra instrument.",
+   "threads": "The 2014 sound team tried to rebuild it and got closest with a hiking-boot sole on bass strings.",
+   "topics": [
+    "Cinema",
+    "Music"
+   ],
+   "url": "https://www.npr.org/2014/05/18/312839612/whats-in-a-roar-crafting-godzillas-iconic-sound",
+   "source": "npr.org",
+   "n": 120,
+   "line": "The roar is a resin-coated glove dragged along the lowest string."
+  },
+  {
+   "id": "made#a7",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "TIE fighters are elephants",
+   "fact": "Ben Burtt slowed down an elephant call and mixed it with a car driving through a puddle. It began as a temporary stand-in for a test screening, and it was all anyone talked about afterwards.",
+   "turn": "The Empire's war machine screams like an elephant.",
+   "threads": "Burtt's method: he wanted Star Wars to sound used and real, so he leaned on things he recorded himself (animals, machines) rather than synthesisers.",
+   "note": "One outlet adds an air-conditioner layer; not well supported.",
+   "topics": [
+    "Cinema",
+    "Music"
+   ],
+   "url": "https://www.slashfilm.com/1294461/sound-of-star-wars-tie-fighters-is-mix-of-elephants-and-cars",
+   "source": "slashfilm.com",
+   "n": 121,
+   "line": "Their scream is an elephant call mixed with a car driving through a puddle."
+  },
+  {
+   "id": "made#a8",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "Blasters are a radio tower",
+   "fact": "Burtt caught his pack on a radio tower's support wire while hiking and heard it twang. He went back with a hammer, hit the wire, and recorded the laser sound of Star Wars.",
+   "turn": "A space-gun sound found on a walk in the woods.",
+   "threads": "Pair it with the TIE fighters, or keep it separate so it's not all Star Wars.",
+   "note": "Where and with what he hit it vary by source. Two Star Wars cues is the limit here; the Kurosawa link is already on the brief's \"too obvious\" list.",
+   "topics": [
+    "Cinema",
+    "Music"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ben_Burtt",
+   "source": "Wikipedia",
+   "n": 122,
+   "line": "The sound is a hammer hitting a tower's support wire."
+  },
+  {
+   "id": "made#a9",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "The raptors are tortoises having sex",
+   "fact": "Gary Rydstrom was recording at Marine World when staff asked if he wanted two mating tortoises. That's the velociraptors' \"bark\" in the kitchen scene in Jurassic Park.",
+   "turn": "The scariest scene of 1993 is two of the slowest animals alive, mating.",
+   "threads": "Rydstrom joked that if people knew where Jurassic Park's sounds came from, it'd be rated R. The T. rex is said to be partly a baby elephant (check).",
+   "note": "The raptors are layered (horse breath, goose hiss). The tortoises are the bark.",
+   "topics": [
+    "Cinema",
+    "Music"
+   ],
+   "url": "https://www.sciencealert.com/the-raptor-noises-in-jurassic-park-are-mating-tortoises",
+   "source": "sciencealert.com",
+   "n": 123,
+   "line": "That's their bark in the kitchen scene of Jurassic Park."
+  },
+  {
+   "id": "made#a10",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "The T-1000 is dog food",
+   "fact": "For the liquid-metal T-1000 sliding through the bars in Terminator 2, Rydstrom turned an open can of dog food upside down and recorded it sliding out. He says it cost 75 cents.",
+   "turn": "Rydstrom's own line: ILM spent millions on the visuals while he was turning over a dog food can. That's the thesis of this whole set.",
+   "threads": "Same film: bullet hits in the T-1000 were a glass pushed into yoghurt. The film won the Oscar for sound effects.",
+   "note": "The 75 cents is his anecdote.",
+   "topics": [
+    "Cinema",
+    "Music"
+   ],
+   "url": "https://designingsound.org/2009/07/09/gary-rydstrom-special-terminator-2-judment-day/",
+   "source": "designingsound.org",
+   "n": 124,
+   "line": "Its liquid-metal sound is dog food sliding out of a can."
+  },
+  {
+   "id": "made#a11",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "E.T. is a retired teacher who smoked two packs a day",
+   "fact": "Ben Burtt overheard Pat Welsh, a woman in her mid-60s, talking in a camera shop in Marin County. Her smoker's rasp became E.T.'s voice. She was paid $380 for nine and a half hours.",
+   "turn": "The world's most loved alien is a stranger Burtt overheard in a shop.",
+   "threads": "She also voiced Leia's bounty-hunter disguise in Return of the Jedi. Burtt added 16 other people and animals to the mix.",
+   "note": "Cigarette count varies; she wasn't the only source.",
+   "topics": [
+    "Cinema",
+    "Music"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Pat_Welsh_(actress)",
+   "source": "Wikipedia",
+   "n": 125,
+   "line": "The voice is mostly a woman overheard in a camera shop."
+  },
+  {
+   "id": "made#a12",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "HAL 9000 is a camera lens",
+   "fact": "HAL's red eye in 2001: A Space Odyssey was built around a Nikkor 8mm fisheye, a lens you could buy for a 35mm stills camera.",
+   "turn": "Cinema's most famous AI is a camera lens. It was always just looking.",
+   "threads": "The lens is now a collector's item because of HAL. A different lens shot HAL's point of view.",
+   "note": "Sources differ on the model (f/8 or f/2.8).",
+   "topics": [
+    "Cinema",
+    "Design",
+    "Computers"
+   ],
+   "url": "https://en.wikipedia.org/wiki/HAL_9000",
+   "source": "Wikipedia",
+   "n": 126,
+   "line": "Cinema's most famous AI is a lens you could buy in a shop."
+  },
+  {
+   "id": "made#a13",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "Blade Runner's Los Angeles is Teesside",
+   "fact": "Ridley Scott spent much of his youth on Teesside, and he based the flaming industrial skyline of Blade Runner (1982) on the ICI chemical works at Wilton and Billingham.",
+   "turn": "The most copied future city in film is a chemical plant in north-east England.",
+   "threads": "A place that inspired a vision of the future and then lost much of its own industry.",
+   "note": "The opening shot is a model, not footage of Wilton. Most sources are local press; find a Scott interview before publishing.",
+   "topics": [
+    "Cinema",
+    "Architecture"
+   ],
+   "url": "https://www.hellorayo.co.uk/hits-radio/teesside/news/ridley-scott-honoured-windsor-castle",
+   "source": "hellorayo.co.uk",
+   "n": 127,
+   "line": "The skyline is based on the chemical works near where Ridley Scott grew up.",
+   "check": true
+  },
+  {
+   "id": "made#a14",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "The orc army is a cricket crowd",
+   "fact": "In February 2002, at a New Zealand v England one-day match in Wellington, Peter Jackson walked onto the pitch at the break and led about 25,000 cricket fans in an Orcish chant. It's the army at Helm's Deep in The Two Towers.",
+   "turn": "An army of monsters is a crowd at a cricket match.",
+   "threads": "They came back to a rugby match for The Return of the King. Thousands of people are in a film without knowing it.",
+   "note": "Crowd size is 25,000 to 30,000 depending on the source.",
+   "topics": [
+    "Cinema",
+    "Cultural events"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium",
+   "source": "Wikipedia",
+   "n": 128,
+   "line": "About 25,000 fans chanted in Orcish during a break in the match."
+  },
+  {
+   "id": "made#a15",
+   "kind": "made",
+   "group": "Screen",
+   "batch": "2026-12-01",
+   "title": "The Creeper is a broken pig",
+   "fact": "In 2009 Markus \"Notch\" Persson tried to model a pig for Minecraft, swapped its height and length, and got a tall thing on four stubby feet. He coloured it green and made it explode.",
+   "turn": "Gaming's best-known monster is a farm animal built wrong.",
+   "threads": "It's an accident cue as much as a made-of cue. More games where a bug became the main character?",
+   "topics": [
+    "Games",
+    "Design"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Creeper_(Minecraft)",
+   "source": "Wikipedia",
+   "n": 129,
+   "line": "A Minecraft pig built with its height and length swapped."
+  },
+  {
+   "id": "made#b1",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The microwave is a melted chocolate bar",
+   "fact": "In 1945 Percy Spencer, an engineer at the radar maker Raytheon, was working next to a magnetron (the part that makes radar's microwaves) when the chocolate bar in his pocket melted. He tried popcorn next. Raytheon patented microwave cooking that year.",
+   "turn": "The most ordinary box in every kitchen is wartime radar, found by accident in a pocket.",
+   "threads": "The first microwave ovens were the size of a fridge and sold to restaurants and ships, not homes. Spencer had no degree; he left school young (check).",
+   "note": "The chocolate story is Spencer's own; it may have been polished in the telling.",
+   "topics": [
+    "Tech",
+    "History",
+    "Brands"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Percy_Spencer",
+   "source": "Wikipedia",
+   "n": 130,
+   "line": "A radar engineer noticed the chocolate in his pocket had melted."
+  },
+  {
+   "id": "made#b2",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The frisbee is a pie tin",
+   "fact": "Yale students used to throw the empty tins from the Frisbie Pie Company, a Connecticut bakery. Fred Morrison, who'd thrown cake tins with his wife on a beach in 1937, made a plastic version. Wham-O bought it and named it after the bakery.",
+   "turn": "A worldwide sport is named after a pie company.",
+   "threads": "Ultimate frisbee started at a New Jersey high school in the late 1960s (check). Ed Headrick, who designed the modern frisbee, reportedly had his ashes moulded into discs (check).",
+   "note": "Morrison's own story starts with a cake tin, not a pie tin. Both are true and the bakery gave the name.",
+   "topics": [
+    "Brands",
+    "Design",
+    "Cultural events"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Frisbee",
+   "source": "Wikipedia",
+   "n": 131,
+   "line": "It's named after a bakery whose empty tins students threw around."
+  },
+  {
+   "id": "made#b3",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "\"Yesterday\" was \"Scrambled Eggs\"",
+   "fact": "Paul McCartney woke up in 1965 with the melody in his head and was convinced he'd stolen it, so he played it to people for weeks asking if they knew it. Until he had words, the working title was \"Scrambled Eggs\" and the placeholder lyrics were about breakfast.",
+   "turn": "One of the most recorded songs ever was a breakfast joke for months.",
+   "threads": "Songs that arrived in dreams. What placeholder words other famous songs had.",
+   "note": "Don't quote the lyrics; describe them.",
+   "topics": [
+    "Music",
+    "People"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Yesterday_(Beatles_song)",
+   "source": "Wikipedia",
+   "n": 132,
+   "line": "That was the working title until McCartney found the words."
+  },
+  {
+   "id": "made#b4",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The Coke bottle is a cocoa pod",
+   "fact": "In 1915 Coca-Cola wanted a bottle you could recognise in the dark or in pieces. At the Root Glass Company in Indiana, staff looked up coca and kola in the encyclopaedia, couldn't find them, and drew the cocoa pod instead. Cocoa has nothing to do with Coke.",
+   "turn": "The world's most famous bottle is a mix-up in a library.",
+   "threads": "The brief was to be recognisable by touch alone. A design built for blind recognition became a logo.",
+   "note": "The story comes from the glassworks' own retelling.",
+   "topics": [
+    "Brands",
+    "Design"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Contour_bottle",
+   "source": "Wikipedia",
+   "n": 133,
+   "line": "Designers looking up coca drew the wrong plant, one that has nothing to do with Coke."
+  },
+  {
+   "id": "made#b5",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "Doritos are Disneyland leftovers",
+   "fact": "Casa de Fritos, a restaurant at Disneyland run by Frito-Lay, started frying its surplus tortillas in the early 1960s and seasoning them. Frito-Lay took them national in 1966.",
+   "turn": "One of the world's biggest snacks began as a theme-park kitchen's waste.",
+   "threads": "Frito-Lay executive Arch West is usually credited, and his family reportedly scattered Doritos at his burial (check). The restaurant's own staff and supplier have a counter-claim.",
+   "note": "Who \"invented\" them is disputed. The Disneyland kitchen part isn't.",
+   "topics": [
+    "Brands",
+    "History"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Doritos",
+   "source": "Wikipedia",
+   "n": 134,
+   "line": "Surplus tortillas, fried up at a restaurant in the park."
+  },
+  {
+   "id": "made#b6",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The QR code is a game of Go",
+   "fact": "In 1994 Masahiro Hara at Denso Wave, a Toyota parts supplier, needed a better barcode to track car parts. The black-and-white square pattern was inspired by the stones on a Go board.",
+   "turn": "The square on every menu and payment screen is a car-parts label based on a board game thousands of years old.",
+   "threads": "Denso chose not to enforce its patent, which is a big part of why the code is everywhere (check).",
+   "topics": [
+    "Tech",
+    "Games",
+    "Design"
+   ],
+   "url": "https://en.wikipedia.org/wiki/QR_code",
+   "source": "Wikipedia",
+   "n": 135,
+   "line": "A car-parts label inspired by the stones on a Go board."
+  },
+  {
+   "id": "made#b7",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The Tube map was drawn in someone's spare time",
+   "fact": "Harry Beck, an engineering draughtsman, drew the London Underground map in his spare time in 1931. He threw out real geography for straight lines and 45-degree angles. The Underground was doubtful, printed it anyway in 1933, and the public took to it at once.",
+   "turn": "One of the most copied designs in the world started as a hobby.",
+   "threads": "His colleagues said it looked like an electrical circuit, and he once drew a joke version with the stations as circuit symbols. Almost every metro map on earth now follows his rules.",
+   "note": "It's often said he based it on circuit diagrams. That's how it looks, not how he described it.",
+   "topics": [
+    "Design",
+    "Architecture"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Tube_map",
+   "source": "Wikipedia",
+   "n": 136,
+   "line": "A draughtsman's hobby project that the Underground doubted."
+  },
+  {
+   "id": "made#b8",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "Play-Doh was wallpaper cleaner",
+   "fact": "In the 1930s a Cincinnati soap company made a putty for wiping coal soot off wallpaper. After the war, homes switched from coal and sales collapsed. A nursery teacher in the family saw children modelling with it, and it was relaunched as a toy in the 1950s.",
+   "turn": "The smell of childhood is a cleaning product.",
+   "threads": "Hasbro later trademarked the smell itself (check).",
+   "note": "Details of who suggested the toy idea come from family accounts.",
+   "topics": [
+    "Brands",
+    "Design",
+    "History"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Play-Doh",
+   "source": "Wikipedia",
+   "n": 137,
+   "line": "A putty for cleaning soot off walls, relaunched as a toy."
+  },
+  {
+   "id": "made#b9",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "Comic Sans was made for a cartoon dog",
+   "fact": "Vincent Connare at Microsoft saw an early version of Microsoft Bob, where a cartoon dog spoke in Times New Roman. It looked too stiff, so he drew a font based on the lettering in The Dark Knight Returns and Watchmen. It was finished too late for Bob.",
+   "turn": "The world's most mocked font comes from Batman comics.",
+   "threads": "It's still used widely in classrooms; some readers with dyslexia find it easier.",
+   "topics": [
+    "Design",
+    "Computers"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Comic_Sans",
+   "source": "Wikipedia",
+   "n": 138,
+   "line": "It was drawn for a Microsoft program, using comic-book lettering."
+  },
+  {
+   "id": "made#b10",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "I ♥ NY was drawn in a taxi",
+   "fact": "Milton Glaser sketched the logo in red crayon on scrap paper in the back of a New York taxi in 1976. He did the job for free.",
+   "turn": "Maybe the most copied logo on earth started on scrap paper in a cab.",
+   "threads": "He was paid nothing while the state made a fortune from it. After 9/11 he redrew it with a dark mark on the heart.",
+   "note": "The 9/11 version is from memory; check before using.",
+   "topics": [
+    "Design",
+    "Brands"
+   ],
+   "url": "https://en.wikipedia.org/wiki/I_Love_New_York",
+   "source": "Wikipedia",
+   "n": 139,
+   "line": "Sketched in crayon on scrap paper, for free."
+  },
+  {
+   "id": "made#b11",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The world's biggest stadium chant is a few people overdubbed",
+   "fact": "The stomp-stomp-clap of \"We Will Rock You\" (1977) is Queen stamping and clapping, recorded over and over and layered with delay so it sounds like a crowd.",
+   "turn": "The sound of a stadium was faked by a band in a studio. Now real stadiums do it back.",
+   "threads": "Brian May wrote it to give the audience something to do. The fake crowd became a real crowd.",
+   "topics": [
+    "Music",
+    "Cultural events"
+   ],
+   "url": "https://en.wikipedia.org/wiki/We_Will_Rock_You",
+   "source": "Wikipedia",
+   "n": 140,
+   "line": "The crowd on \"We Will Rock You\" is just Queen, recorded over and over."
+  },
+  {
+   "id": "made#b12",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The Nokia ringtone is a Spanish guitar waltz from 1902",
+   "fact": "The tune is a phrase from Gran Vals, a classical guitar piece by Francisco Tárrega. Nokia put it on its phones in the 1990s.",
+   "turn": "The sound of the mobile age is a guitar piece from over a century ago.",
+   "threads": "Tárrega had no idea; the piece was long out of copyright. Other famous ringtones and start-up sounds with old sources.",
+   "topics": [
+    "Music",
+    "Tech",
+    "Brands"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Nokia_tune",
+   "source": "Wikipedia",
+   "n": 141,
+   "line": "A phrase from a classical guitar piece that was long out of copyright."
+  },
+  {
+   "id": "made#b13",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "Chanel's revolution was underwear fabric",
+   "fact": "Around the First World War, Coco Chanel made loose, comfortable women's clothes from jersey, a cheap knit mostly used for men's underwear.",
+   "turn": "The biggest name in luxury was built on underwear cloth.",
+   "threads": "Wartime shortages made cheap fabric a necessity before it was a style.",
+   "topics": [
+    "Fashion",
+    "Brands",
+    "History"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Coco_Chanel",
+   "source": "Wikipedia",
+   "n": 142,
+   "line": "She built luxury on jersey, a cheap cloth used for men's underwear."
+  },
+  {
+   "id": "made#b14",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The Great Wave is painted with a lab accident",
+   "fact": "Around 1706 a Berlin colour-maker named Diesbach tried to make red dye using potash tainted with blood and got a deep blue instead: Prussian blue. A century later it reached Japan, and Hokusai used it heavily in The Great Wave (around 1831).",
+   "turn": "Japan's most famous image is coloured with a German mistake involving blood.",
+   "threads": "The same compound is now a medicine for radioactive poisoning (check).",
+   "note": "\"Believed to\" be accidental; that's how the source puts it.",
+   "topics": [
+    "History",
+    "Design",
+    "Physics"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Prussian_blue",
+   "source": "Wikipedia",
+   "n": 143,
+   "line": "Its blue comes from a Berlin colour-maker's failed attempt at red."
+  },
+  {
+   "id": "made#b15",
+   "kind": "made",
+   "group": "Across culture",
+   "batch": "2026-12-01",
+   "title": "The most-seen photo in history is a field in Sonoma",
+   "fact": "\"Bliss\", the green hill and blue sky behind Windows XP, was shot in Sonoma County, California, in 1996 by Charles O'Rear on his way to see his girlfriend. Microsoft bought it.",
+   "turn": "Billions of people stared at a field near wine country without knowing it was real.",
+   "threads": "The hill is planted with vines now and looks nothing like the picture.",
+   "note": "\"Most viewed\" is an estimate, widely repeated. The girlfriend detail is from memory (check).",
+   "topics": [
+    "Computers",
+    "Internet history and culture",
+    "Design"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Bliss_(image)",
+   "source": "Wikipedia",
+   "n": 144,
+   "line": "The Windows XP hill is a real place in California."
+  },
+  {
+   "id": "extra#marville",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-12-05",
+   "title": "Paris paid a man to photograph streets it was about to demolish. Second Life has one too",
+   "fact": "In 1862 Paris named Charles Marville its official photographer, and he shot the medieval streets that were about to come down for the grand boulevards: about 425 pictures, now the main record of a city that's gone.",
+   "turn": "Game photographers are the only archive of worlds switched off by the companies that built them. Marville was paid by the demolisher too.",
+   "note": "Check when Inara Pey's Second Life blog started and how many posts carry closure notes. No memorial series of a single dying game found yet.",
+   "topics": [
+    "Games",
+    "History"
+   ],
+   "source": "National Gallery of Art: Charles Marville",
+   "url": "https://www.nga.gov/features/marville.html",
+   "n": 145,
+   "line": "Game photographers now do the same for online worlds that get switched off.",
+   "check": true
+  },
+  {
+   "id": "extra#hud",
+   "kind": "spark",
+   "group": "Odd couple",
+   "batch": "2026-12-05",
+   "title": "The first thing a game photographer does is switch off the HUD. Instagram is the same move",
+   "fact": "The HUD is the health bar, the map, the ammo, the quest log. Take it away and all the struggle disappears, and what's left looks effortless.",
+   "turn": "Your private self is the HUD: the health bar, the stats, the struggle. Your public self is the screenshot. We're all virtual photographers of our own lives.",
+   "note": "Check the exact wording of Duncan Harris's line about screenshots lying by leaving things out.",
+   "topics": [
+    "Games",
+    "Internet history and culture"
+   ],
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Virtual_photography",
+   "n": 146,
+   "line": "They hide the health bar and stats for a clean shot, and we do that to our lives."
+  }
+ ]
+}

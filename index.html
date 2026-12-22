@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Storytime Kid ideas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Every Storytime Kid idea, explained in a line and opened up in full.">
+<meta name="theme-color" content="#3d4829">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath fill='%23ece5d8' d='M0 0h9v9H0z'/%3E%3Cpath fill='%23272523' d='M4 1h1v7H4zM1 4h7v1H1zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Handjet:wght@400;500;600&family=Jacquard+12&family=Jersey+10&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--desk:#3d4829;--paper:#ece5d8;--band:#d1c9b5;--rule:#aaa290;--ink:#272523;--soft:#6a6456;
+  --read:"Handjet","VT323",ui-monospace,Menlo,monospace;--label:"Jersey 10","Handjet",ui-monospace,monospace;--title:"Jacquard 12","Handjet",serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:500 22px/1.16 var(--read);padding:clamp(14px,3.6vmin,46px);-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit;border-radius:0}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:-3px}
+::selection{background:var(--ink);color:var(--paper)}
+h1,h2,h3,p,ol,ul{margin:0;padding:0;font-weight:inherit;font-size:inherit}
+.screen{height:100%;max-width:1720px;margin:auto;background:var(--paper);border:6px solid #0d1011;border-radius:12px;box-shadow:0 0 0 1px #566040,0 22px 50px -8px #10150ab3;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr)}
+/* the bar */
+.bar{display:flex;background:var(--band);border-bottom:1px solid var(--rule);box-shadow:0 2px 0 var(--paper),0 3px 0 var(--rule);position:relative;z-index:3;margin-bottom:3px;height:44px}
+.bar button,.label{font:400 18px/1 var(--label);letter-spacing:.03em;text-transform:uppercase}
+.bar button{padding:0 16px;border-right:1px solid var(--rule);color:#4c473d;white-space:nowrap}
+.bar button:hover{background:#ddd6c5}
+.bar [aria-pressed=true]{background:var(--paper);color:var(--ink)}
+.bar .mark{padding:0 11px;display:grid;place-items:center}.mark svg{width:20px;display:block}
+.tabs{display:flex;overflow-x:auto;scrollbar-width:none}
+.tabs i{font-style:normal;color:var(--soft);margin-left:6px}
+.bar .find{margin-left:auto;display:flex;align-items:center;border-left:1px solid var(--rule);flex:0 1 250px}
+.find input{width:100%;height:100%;border:0;background:none;padding:0 14px;font:500 20px var(--read);outline-offset:-3px}
+.find input::placeholder{color:var(--soft);opacity:1}
+.bar .pull{border:0;border-left:1px solid var(--rule)}
+/* the three columns */
+.desk{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.92fr) minmax(0,1.02fr);min-height:0}
+.col{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--rule) transparent;position:relative}
+.pic{position:relative;overflow:hidden;border-inline:1px solid var(--rule);background:var(--paper)}
+.pic canvas{display:block;image-rendering:pixelated;position:absolute;left:0;bottom:0}
+.label{color:var(--soft);padding:14px 14px 13px;border-bottom:1px solid var(--rule);display:flex;gap:12px;justify-content:space-between;align-items:center;background:var(--paper)}
+*+.label{border-top:1px solid var(--rule)}
+.links{background:var(--band);padding:13px 14px 15px;line-height:1.22}
+.links button,.links a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.links button:hover,.links a:hover,.near button:hover{background:var(--ink);color:var(--paper);text-decoration:none}
+.links [aria-pressed=true]{background:var(--ink);color:var(--paper);text-decoration:none;box-shadow:0 0 0 3px var(--ink)}
+.links span{color:var(--soft);margin:0 7px}
+.links small{font-size:.82em;color:inherit;opacity:.72;margin-left:4px}
+/* the list */
+.group{position:sticky;top:0;z-index:2}
+.list{list-style:none}
+.idea{display:grid;grid-template-columns:46px minmax(0,1fr);width:100%;padding:13px 18px 14px 14px;position:relative}
+li+li .idea::before{content:"";position:absolute;left:60px;right:18px;top:0;border-top:1px dotted var(--rule)}
+.idea .no{font:400 18px/1.35 var(--label);color:var(--soft)}
+.idea b{display:block;font-weight:600;font-size:24px;line-height:1.08;margin-bottom:4px}
+.idea em{font-style:normal;color:#45403a;display:block}
+.tag{font:400 15px/1 var(--label);letter-spacing:.03em;text-transform:uppercase;color:var(--soft);display:inline-block;margin-top:7px;margin-right:12px}
+.idea:hover{background:#e3dccc}
+.idea[aria-current=true]{background:var(--ink);color:var(--paper)}
+.idea[aria-current=true] :is(em,.no,.tag){color:#cfc7b5}
+li:has([aria-current=true])+li .idea::before,.idea[aria-current=true]::before{visibility:hidden}
+.none{padding:26px 18px}.about{padding:13px 18px 15px 14px;border-bottom:1px solid var(--rule)}
+/* the open idea */
+.open{padding:26px 26px 24px}
+.open>*+*{margin-top:13px}
+h2{font:400 clamp(38px,3.3vw,54px)/.93 var(--title);letter-spacing:-.005em;text-wrap:balance;overflow-wrap:break-word}h2 .num{font:400 .86em/1 var(--label)}
+.star{padding-left:.62em;text-indent:-.62em;max-width:60ch}
+.star::before{content:"*";color:var(--soft);display:inline-block;width:.62em;text-indent:0}
+.lead{font-size:26px;line-height:1.12;font-weight:600;padding:0;text-indent:0}
+.steps{list-style:none}
+.steps li{display:grid;grid-template-columns:30px 1fr;position:relative;padding-bottom:13px}
+.steps li::before{content:"";width:9px;height:9px;background:var(--ink);margin-top:8px}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:4px;top:22px;bottom:-3px;border-left:1px dashed var(--soft)}
+.steps li:last-child{padding:0}
+.steps li:last-child::before{background:none;box-shadow:inset 0 0 0 2px var(--ink)}
+.move{display:flex;flex:none}.move button{font:inherit;text-transform:inherit;padding:13px 12px;margin:-14px 0 -13px;border-left:1px solid var(--rule);color:var(--ink)}
+.move button:last-child{margin-right:-14px}.move button:hover{background:var(--band)}
+.near button{display:block;padding:4px 0}
+/* the overview */
+.kinds{display:grid;gap:18px}
+.kinds button{display:block;width:100%}
+.kinds .top{display:flex;align-items:baseline;gap:12px}
+.kinds .top b{font:400 46px/.9 var(--title)}.kinds .top u{font-weight:600;font-size:26px;text-underline-offset:4px;text-decoration-thickness:1px}
+.kinds button:hover u{background:var(--ink);color:var(--paper)}
+.count{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 30px;gap:12px;align-items:center;width:100%;padding:5px 0;line-height:1.1}
+.count i{height:15px;display:block;background:conic-gradient(var(--ink) 25%,transparent 0 50%,var(--ink) 0 75%,transparent 0) 0 0/4px 4px;border-right:3px solid var(--ink)}
+.count:hover i{background:var(--ink)}
+.count span:last-child{text-align:right}
+.foot{color:var(--soft);font-size:19px}
+@media(max-width:1180px){
+  .desk{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:minmax(170px,30%) minmax(0,1fr)}
+  .left{grid-row:1/3;border-right:1px solid var(--rule)}.pic{border:0;border-bottom:1px solid var(--rule)}
+  .bar .find{flex-basis:180px}
+}
+@media(max-width:760px){
+  html,body{height:auto}
+  body{padding:0;background:var(--paper);font-size:21px}
+  .screen{height:auto;min-height:100svh;border:0;border-radius:0;box-shadow:none;overflow:clip;display:block}
+  .bar{position:sticky;top:0;height:auto;display:grid;grid-template-columns:46px minmax(0,1fr) auto;padding-top:env(safe-area-inset-top,0px)}
+  .bar button{min-height:46px;padding:0 13px}.bar .mark{grid-row:2;padding:0}
+  .tabs{grid-column:1/-1;border-bottom:1px solid var(--rule)}.bar .tabs button{flex:1 0 auto;text-align:center;font-size:17px;padding:0 8px}.tabs i{margin-left:4px}
+  .tabs button:last-child{border-right:0}.bar .find{margin:0;border:0;height:46px}
+  .desk{display:flex;flex-direction:column}.col{overflow:visible}
+  .pic{order:-1;height:min(62vw,34svh)}.left{border:0}.group{top:calc(93px + env(safe-area-inset-top,0px))}
+  .right{display:none}.over .right{display:block}.over .left{display:none}
+  .open{padding:22px 16px}.idea{padding-right:16px}
+  .move button{min-width:46px}
+}
+</style>
+</head>
+<body>
+<div class="screen">
+  <header class="bar">
+    <button class="mark" id="home" aria-label="Overview"><svg viewBox="0 0 11 11" fill="currentColor" aria-hidden="true"><path d="M5 0h1v11H5zM0 5h11v1H0zM2 2h1v1H2zM3 3h1v1H3zM8 2h1v1H8zM7 3h1v1H7zM2 8h1v1H2zM3 7h1v1H3zM8 8h1v1H8zM7 7h1v1H7z"/></svg></button>
+    <nav class="tabs" id="tabs" aria-label="Kinds of idea"></nav>
+    <label class="find"><input id="find" type="search" placeholder="Search the ideas" aria-label="Search the ideas" autocomplete="off"></label>
+    <button class="pull" id="pull" title="Open one at random">Pull one</button>
+  </header>
+  <main class="desk">
+    <section class="col left" id="left" aria-label="Ideas"><p class="none">Opening the drawer…</p></section>
+    <div class="pic" id="pic" aria-hidden="true"><canvas></canvas></div>
+    <section class="col right" id="right" aria-label="The open idea" aria-live="polite"></section>
+  </main>
+</div>
+<script src="art.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const cap = s => s ? s[0].toUpperCase() + s.slice(1) : "";
+const safe = u => /^https?:\/\//.test(u || "") ? esc(u) : "";
+const when = d => d ? new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "";
+const KINDS = {
+  argument: ["Arguments", "A point about culture, usually sparked by something you read and often brought home to India."],
+  spark: ["Sparks", "One true, odd thing or a personal prompt. No angle yet: that part is yours."],
+  made: ["Made of something else", "One repeatable format. Something huge that was made from something ordinary."],
+  captured: ["Captured", "Thoughts you caught on your phone that were filed under Storytime Kid."]
+};
+const art = new Art($("#pic canvas"));
+const at = { kind: "all", group: "", only: "", q: "", n: 0 };
+let ideas = [], byN = new Map(), newest = "";
+
+const fresh = i => i.batch && newest && (new Date(newest) - new Date(i.batch)) < 7 * 864e5;
+const ONLY = { fresh: ["New", fresh], first: ["Make these first", i => i.first], check: ["Check first", i => i.check] };
+const text = i => i.text ??= [i.n, i.title, i.line, i.group, i.hook, (i.chain || []).join(" "), i.turn, i.fact, i.threads, i.source, (i.topics || []).join(" ")].join(" ").toLowerCase();
+const shown = () => { const words = at.q.toLowerCase().split(/\s+/).filter(Boolean);
+  return ideas.filter(i => (at.kind === "all" || i.kind === at.kind) && (!at.group || i.group === at.group) && (!at.only || ONLY[at.only][1](i)) && words.every(w => text(i).includes(w))); };
+const tally = list => { const m = new Map(); list.forEach(i => m.set(i.group, (m.get(i.group) || 0) + 1)); return [...m]; };
+const subject = i => i.id.startsWith("extra") ? "camera" : SUBJECT[i.group] || "pencil";
+
+function tabs() {
+  const has = Object.keys(KINDS).filter(k => ideas.some(i => i.kind === k));
+  $("#tabs").innerHTML = [["all", "All", ideas.length], ...has.map(k => [k, k === "made" ? "Made of" : KINDS[k][0], ideas.filter(i => i.kind === k).length])]
+    .map(([k, name, n]) => `<button data-kind="${k}" aria-pressed="${at.kind === k}">${name}<i>${n}</i></button>`).join("");
+}
+
+function list() {
+  const some = shown(), pool = ideas.filter(i => at.kind === "all" || i.kind === at.kind);
+  const quick = Object.entries(ONLY).map(([k, [name, test]]) => [k, name, pool.filter(test).length]).filter(x => x[2]);
+  const chips = [
+    ...(at.kind === "all" ? [] : tally(pool).map(([g, n]) => `<button data-group="${esc(g)}" aria-pressed="${at.group === g}">${esc(g)}<small>${n}</small></button>`)),
+    ...quick.map(([k, name, n]) => `<button data-only="${k}" aria-pressed="${at.only === k}">${name}<small>${n}</small></button>`)];
+  const groups = [];
+  for (const i of some) {
+    const key = i.kind + i.group + i.batch, g = groups.at(-1);
+    if (g?.key === key) g.items.push(i); else groups.push({ key, i, items: [i] });
+  }
+  $("#left").innerHTML =
+    `<h1 class="label"><span>${some.length === ideas.length ? `All ${ideas.length} ideas` : `${some.length} of ${ideas.length} ideas`}:</span>${at.group || at.only || at.q ? `<button data-clear style="font:inherit;text-decoration:underline">CLEAR</button>` : ""}</h1>` +
+    (at.kind === "all" ? "" : `<p class="about">${KINDS[at.kind][1]}</p>`) + (chips.length ? `<div class="links">${chips.join("<span>/</span>")}</div>` : "") +
+    (groups.map(g => `<h2 class="label group" style="letter-spacing:.03em"><span>${esc(g.i.group)}:</span><span>${esc(when(g.i.batch).replace(/ \d{4}$/, ""))}</span></h2><ul class="list">` +
+      g.items.map(i => `<li><button class="idea" data-n="${i.n}" aria-current="${i.n === at.n}"><span class="no">${i.n}</span><span><b>${esc(cap(i.title))}</b><em>${esc(i.line)}</em>` +
+        (fresh(i) ? `<span class="tag">New</span>` : "") + (i.first ? `<span class="tag">Make first</span>` : "") + (i.check ? `<span class="tag">Check first</span>` : "") + `</span></button></li>`).join("") + "</ul>").join("")
+      || `<p class="none">*Nothing here matches. Try another word, or clear the filters.</p>`);
+}
+
+const block = (label, body) => body ? `<h3 class="label">${label}:</h3><div class="open">${body}</div>` : "";
+const star = s => s ? `<p class="star">${esc(cap(s))}</p>` : "";
+
+function near(i) {
+  const score = j => (j.topics || []).filter(t => (i.topics || []).includes(t)).length * 2 + (j.group === i.group) * 1.5 + (j.kind === i.kind) * .5 - Math.abs(j.n - i.n) / 200;
+  return ideas.filter(j => j !== i).sort((a, b) => score(b) - score(a)).slice(0, 4);
+}
+
+function open(i) {
+  const run = shown(), k = run.indexOf(i), prev = run[k - 1], next = run[k + 1], url = safe(i.url);
+  const made = i.kind === "made", tags = [i.format, i.first && "Make this first", i.check && "Check first"].filter(Boolean);
+  const src = i.source || (url ? new URL(i.url).hostname.replace("www.", "") : "");
+  $("#right").innerHTML = `<div>
+    <div class="label"><span>No. ${i.n} / ${esc(i.group)}</span><span class="move"><button data-n="${prev?.n || ""}" ${prev ? "" : "disabled style='opacity:.3'"} aria-label="Previous idea">&lt;</button><button data-n="${next?.n || ""}" ${next ? "" : "disabled style='opacity:.3'"} aria-label="Next idea">&gt;</button><button data-close aria-label="Back to the overview">X</button></span></div>
+    <div class="open"><h2>${cap(i.title).split(/([\d][\d,.%]*|♥)/).map((s, k) => k % 2 ? `<span class="num">${esc(s)}</span>` : esc(s)).join("")}</h2><p class="lead">${esc(i.line)}</p>${tags.length ? `<p>${tags.map(t => `<span class="tag" style="margin-top:0">${esc(t)}</span>`).join("")}</p>` : ""}</div>
+    ${block("The hook", star(i.hook))}
+    ${i.fact !== i.line ? block(made ? "What happened" : "The story", star(i.fact)) : ""}
+    ${block("How it unfolds", i.chain && `<ol class="steps">${i.chain.map(s => `<li><span>${esc(cap(s))}</span></li>`).join("")}</ol>`)}
+    ${block(made ? "Why it lands" : "The turn", star(i.turn))}
+    ${block("Threads to pull", star(i.threads))}
+    ${block("Before you make it", star(i.note))}
+    ${src ? `<h3 class="label">Source:</h3><div class="links">${url ? `<a href="${url}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</div>` : ""}
+    ${i.topics ? `<h3 class="label">Topics:</h3><div class="links">${i.topics.map(t => `<button data-topic="${esc(t)}">${esc(t)}</button>`).join("<span>/</span>")}</div>` : ""}
+    <h3 class="label">Sits next to:</h3><div class="open near">${near(i).map(j => `<button class="star" data-n="${j.n}" style="margin:0">${esc(cap(j.title))}</button>`).join("")}</div>
+    <p class="open foot">Filed ${esc(when(i.batch))}</p></div>`;
+  art.show(subject(i), i.n);
+}
+
+function overview() {
+  const has = Object.keys(KINDS).filter(k => ideas.some(i => i.kind === k)), all = tally(ideas).sort((a, b) => b[1] - a[1]), most = all[0][1];
+  $("#right").innerHTML = `<div><div class="label"><span>What's in here:</span></div>
+    <div class="open"><p class="lead">${ideas.length} ideas for Storytime Kid, each explained in a line. Open one for the whole thing.</p></div>
+    <h3 class="label">The kinds:</h3><div class="open kinds">${has.map(k => `<button data-kind="${k}" style="margin:0"><span class="top"><b>${ideas.filter(i => i.kind === k).length}</b><u>${KINDS[k][0]}</u></span><span>${KINDS[k][1]}</span></button>`).join("")}</div>
+    <h3 class="label">Where they sit:</h3><div class="open">${all.map(([g, n]) => `<button class="count" data-go="${esc(g)}" style="margin:0"><span>${esc(g)}</span><i style="width:${n / most * 100}%"></i><span>${n}</span></button>`).join("")}</div>
+    <p class="open foot">Last new idea came in on ${esc(when(newest))}. The page checks the vault every night.</p></div>`;
+  const i = shown()[0] || ideas[0];
+  art.show(subject(i), i.n);
+}
+
+const phone = matchMedia("(max-width:760px)");
+let listY = 0;
+function go(n, push = true) {
+  const i = byN.get(+n), was = at.n;
+  if (!was && i && phone.matches) listY = scrollY;
+  at.n = i ? i.n : 0;
+  document.body.classList.toggle("over", !!i);
+  if (push) history.pushState(null, "", i ? "#" + i.n : location.pathname + location.search);
+  document.title = i ? cap(i.title) + " · Storytime Kid ideas" : "Storytime Kid ideas";
+  i ? open(i) : overview();
+  $("#right").scrollTop = 0;
+  document.querySelectorAll(".idea").forEach(b => b.setAttribute("aria-current", +b.dataset.n === at.n));
+  const row = $(`.idea[data-n="${at.n}"]`);
+  if (phone.matches) { if (i) scrollTo(0, 0); else if (was) scrollTo(0, listY); }
+  else if (row) { const b = row.getBoundingClientRect(), box = $("#left").getBoundingClientRect(); if (b.top < box.top + 50 || b.bottom > box.bottom) row.scrollIntoView({ block: "center" }); }
+}
+function filter(change) {
+  Object.assign(at, change); tabs(); list();
+  $("#left").scrollTop = 0;
+  if (phone.matches || !at.n) go(0, !!at.n);
+  else open(byN.get(at.n));
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return;
+  const d = b.dataset;
+  if (d.n) go(d.n);
+  else if (d.kind) { $("#find").value = ""; filter({ kind: d.kind, group: "", only: "", q: "" }); }
+  else if (d.group) filter({ group: at.group === d.group ? "" : d.group });
+  else if (d.go) { const i = ideas.find(x => x.group === d.go); filter({ kind: i.kind, group: d.go, only: "", q: "" }); }
+  else if (d.only) filter({ only: at.only === d.only ? "" : d.only });
+  else if (d.topic) { $("#find").value = d.topic; filter({ kind: "all", group: "", only: "", q: d.topic }); }
+  else if ("clear" in d) { $("#find").value = ""; filter({ group: "", only: "", q: "" }); }
+  else if ("close" in d) go(0);
+  else if (b.id === "home") { $("#find").value = ""; at.n = 0; filter({ kind: "all", group: "", only: "", q: "" }); history.replaceState(null, "", location.pathname); }
+  else if (b.id === "pull") { const some = shown().filter(i => i.n !== at.n); if (some.length) go(some[Math.floor(Math.random() * some.length)].n); }
+});
+$("#find").addEventListener("input", e => filter({ q: e.target.value.trim(), kind: "all", group: "", only: "" }));
+addEventListener("popstate", () => go(location.hash.slice(1), false));
+addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const typing = e.target.matches("input");
+  if (e.key === "/" && !typing) { e.preventDefault(); $("#find").focus(); }
+  else if (e.key === "Escape") { if (typing) e.target.blur(); else if (at.n) go(0); }
+  else if (!typing && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
+    const run = [...document.querySelectorAll(".idea")].map(b => +b.dataset.n), k = run.indexOf(at.n), n = run[at.n ? k + (e.key === "ArrowRight" ? 1 : -1) : 0];
+    if (n) go(n);
+  }
+});
+
+fetch("ideas.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+  ideas = d.ideas; byN = new Map(ideas.map(i => [i.n, i]));
+  // newest batch first; inside a batch, a section's ideas stay together
+  const lead = {}; ideas.forEach(i => lead[i.batch + i.group] ??= i.n);
+  ideas.sort((a, b) => b.batch.localeCompare(a.batch) || lead[a.batch + a.group] - lead[b.batch + b.group] || a.n - b.n);
+  newest = ideas.reduce((m, i) => i.batch > m ? i.batch : m, "");
+  tabs(); list(); go(location.hash.slice(1), false);
+}).catch(() => { $("#left").innerHTML = `<p class="none">*The ideas didn't load. Check your connection and refresh.</p>`; });
+}
+</script>
+</body>
+</html>
