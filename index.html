@@ -2,10 +2,10 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<title>Storytime Kid ideas</title>
+<title>Idea dashboard</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Every Storytime Kid idea, explained in a line and opened up in full.">
+<meta name="description" content="Every idea from Storytime Kid, Fourthwall and the Writing studio, explained in a line and opened up in full.">
 <meta name="theme-color" content="#3d4829">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'%3E%3Cpath fill='%23ece5d8' d='M0 0h9v9H0z'/%3E%3Cpath fill='%23272523' d='M4 1h1v7H4zM1 4h7v1H1zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,6 +43,7 @@ h1,h2,h3,p,ol,ul{margin:0;padding:0;font-weight:inherit;font-size:inherit}
 .pic{position:relative;overflow:hidden;border-inline:1px solid var(--rule);background:var(--paper)}
 .pic canvas{display:block;image-rendering:pixelated;position:absolute;left:0;bottom:0}
 .label{color:var(--soft);padding:14px 14px 13px;border-bottom:1px solid var(--rule);display:flex;gap:12px;justify-content:space-between;align-items:center;background:var(--paper)}
+.label .day{flex:none}.label span:first-child{line-height:1.12}
 *+.label{border-top:1px solid var(--rule)}
 .links{background:var(--band);padding:13px 14px 15px;line-height:1.22}
 .links button,.links a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
@@ -102,7 +103,7 @@ h2{font:400 clamp(38px,3.3vw,54px)/.93 var(--title);letter-spacing:-.005em;text-
   .screen{height:auto;min-height:100svh;border:0;border-radius:0;box-shadow:none;overflow:clip;display:block}
   .bar{position:sticky;top:0;height:auto;display:grid;grid-template-columns:46px minmax(0,1fr) auto;padding-top:env(safe-area-inset-top,0px)}
   .bar button{min-height:46px;padding:0 13px}.bar .mark{grid-row:2;padding:0}
-  .tabs{grid-column:1/-1;border-bottom:1px solid var(--rule)}.bar .tabs button{flex:1 0 auto;text-align:center;font-size:17px;padding:0 8px}.tabs i{margin-left:4px}
+  .tabs{grid-column:1/-1;border-bottom:1px solid var(--rule)}.bar .tabs button{flex:1 0 auto;text-align:center;font-size:17px;padding:0 8px}.tabs i{display:none}
   .tabs button:last-child{border-right:0}.bar .find{margin:0;border:0;height:46px}
   .desk{display:flex;flex-direction:column}.col{overflow:visible}
   .pic{order:-1;height:min(62vw,34svh)}.left{border:0}.group{top:calc(93px + env(safe-area-inset-top,0px))}
@@ -140,29 +141,41 @@ const KINDS = {
   made: ["Made of something else", "One repeatable format. Something huge that was made from something ordinary."],
   captured: ["Captured", "Thoughts you caught on your phone that were filed under Storytime Kid."]
 };
+const HOMES = {
+  kid: ["Storytime Kid", "Ideas for the page: arguments, sparks and one repeatable format."],
+  fourthwall: ["Fourthwall", "The stories behind things everyone knows, grouped by where each one fell when the pool was judged."],
+  inbox: ["Writing studio", "The Idea inbox. Longer thoughts still being worked out, by subject."]
+};
+const SHELF = {
+  "The shortlist": "The 12 to make first, told from the maker's side.", "The top 25": "Winners of the big sort, with every fact checked.", "The bench": "Good enough to make. Cut only for variety, so they're next in line.",
+  "Never researched": "Strong titles with nothing behind them yet.", "Set aside": "True, but too big, too vague or too familiar as they stand.", "Facts don't hold": "Don't make these as told. The claim is wrong or unproven.",
+  "Not a Fourthwall story": "Mostly about AI, design prizes and the internet. Good for a different shelf.", "Story batch": "Twenty story leads from 8 October, less the ones told better elsewhere.", "New batch": "Written since the pool was sorted."
+};
+const home = i => HOMES[i.kind] ? i.kind : "kid", within = (i, k) => k === "all" || i.kind === k || home(i) === k;
+const about = k => (KINDS[k] || HOMES[k] || ["", ""])[1];
 const art = new Art($("#pic canvas"));
 const at = { kind: "all", group: "", only: "", q: "", n: 0 };
 let ideas = [], byN = new Map(), newest = "";
 
 const fresh = i => i.batch && newest && (new Date(newest) - new Date(i.batch)) < 7 * 864e5;
 const ONLY = { fresh: ["New", fresh], first: ["Make these first", i => i.first], check: ["Check first", i => i.check] };
-const text = i => i.text ??= [i.n, i.title, i.line, i.group, i.hook, (i.chain || []).join(" "), i.turn, i.fact, i.threads, i.source, (i.topics || []).join(" ")].join(" ").toLowerCase();
+const text = i => i.text ??= [i.n, i.title, i.line, i.group, i.hook, (i.chain || []).join(" "), i.turn, i.fact, i.threads, i.source, i.object, i.lands, i.steal, i.why, i.fell, HOMES[home(i)][0], ...(i.summary || []), ...(i.points || []), ...(i.takes || []), (i.topics || []).join(" ")].join(" ").toLowerCase();
 const shown = () => { const words = at.q.toLowerCase().split(/\s+/).filter(Boolean);
-  return ideas.filter(i => (at.kind === "all" || i.kind === at.kind) && (!at.group || i.group === at.group) && (!at.only || ONLY[at.only][1](i)) && words.every(w => text(i).includes(w))); };
+  return ideas.filter(i => within(i, at.kind) && (!at.group || i.group === at.group) && (!at.only || ONLY[at.only][1](i)) && words.every(w => text(i).includes(w))); };
 const tally = list => { const m = new Map(); list.forEach(i => m.set(i.group, (m.get(i.group) || 0) + 1)); return [...m]; };
 const subject = i => i.id.startsWith("extra") ? "camera" : SUBJECT[i.group] || "pencil";
 
 function tabs() {
-  const has = Object.keys(KINDS).filter(k => ideas.some(i => i.kind === k));
-  $("#tabs").innerHTML = [["all", "All", ideas.length], ...has.map(k => [k, k === "made" ? "Made of" : KINDS[k][0], ideas.filter(i => i.kind === k).length])]
-    .map(([k, name, n]) => `<button data-kind="${k}" aria-pressed="${at.kind === k}">${name}<i>${n}</i></button>`).join("");
+  $("#tabs").innerHTML = [["all", "All"], ...Object.entries(HOMES).map(([k, v]) => [k, v[0]])].map(([k, name]) => [k, name, ideas.filter(i => within(i, k)).length])
+    .map(([k, name, n]) => `<button data-kind="${k}" aria-pressed="${at.kind === k || (k === "kid" && at.kind in KINDS)}">${name}<i>${n}</i></button>`).join("");
 }
 
 function list() {
-  const some = shown(), pool = ideas.filter(i => at.kind === "all" || i.kind === at.kind);
+  const some = shown(), pool = ideas.filter(i => within(i, at.kind)), kid = at.kind === "kid" || at.kind in KINDS;
   const quick = Object.entries(ONLY).map(([k, [name, test]]) => [k, name, pool.filter(test).length]).filter(x => x[2]);
   const chips = [
-    ...(at.kind === "all" ? [] : tally(pool).map(([g, n]) => `<button data-group="${esc(g)}" aria-pressed="${at.group === g}">${esc(g)}<small>${n}</small></button>`)),
+    ...(kid ? Object.keys(KINDS).map(k => [k, ideas.filter(i => i.kind === k).length]).filter(x => x[1]).map(([k, n]) => `<button data-kind="${at.kind === k ? "kid" : k}" aria-pressed="${at.kind === k}">${KINDS[k][0]}<small>${n}</small></button>`) : []),
+    ...(at.kind === "all" || at.kind === "kid" ? [] : tally(pool).map(([g, n]) => `<button data-group="${esc(g)}" aria-pressed="${at.group === g}">${esc(g)}<small>${n}</small></button>`)),
     ...quick.map(([k, name, n]) => `<button data-only="${k}" aria-pressed="${at.only === k}">${name}<small>${n}</small></button>`)];
   const groups = [];
   for (const i of some) {
@@ -171,8 +184,8 @@ function list() {
   }
   $("#left").innerHTML =
     `<h1 class="label"><span>${some.length === ideas.length ? `All ${ideas.length} ideas` : `${some.length} of ${ideas.length} ideas`}:</span>${at.group || at.only || at.q ? `<button data-clear style="font:inherit;text-decoration:underline">CLEAR</button>` : ""}</h1>` +
-    (at.kind === "all" ? "" : `<p class="about">${KINDS[at.kind][1]}</p>`) + (chips.length ? `<div class="links">${chips.join("<span>/</span>")}</div>` : "") +
-    (groups.map(g => `<h2 class="label group" style="letter-spacing:.03em"><span>${esc(g.i.group)}:</span><span>${esc(when(g.i.batch).replace(/ \d{4}$/, ""))}</span></h2><ul class="list">` +
+    (at.kind === "all" ? "" : `<p class="about">${esc(SHELF[at.group] || about(at.kind))}</p>`) + (chips.length ? `<div class="links">${chips.join("<span>/</span>")}</div>` : "") +
+    (groups.map(g => `<h2 class="label group" style="letter-spacing:.03em"><span>${at.kind === "all" ? HOMES[home(g.i)][0] + " / " : ""}${esc(g.i.group)}:</span><span class="day">${esc(when(g.i.batch).replace(/ \d{4}$/, ""))}</span></h2><ul class="list">` +
       g.items.map(i => `<li><button class="idea" data-n="${i.n}" aria-current="${i.n === at.n}"><span class="no">${i.n}</span><span><b>${esc(cap(i.title))}</b><em>${esc(i.line)}</em>` +
         (fresh(i) ? `<span class="tag">New</span>` : "") + (i.first ? `<span class="tag">Make first</span>` : "") + (i.check ? `<span class="tag">Check first</span>` : "") + `</span></button></li>`).join("") + "</ul>").join("")
       || `<p class="none">*Nothing here matches. Try another word, or clear the filters.</p>`);
@@ -180,25 +193,39 @@ function list() {
 
 const block = (label, body) => body ? `<h3 class="label">${label}:</h3><div class="open">${body}</div>` : "";
 const star = s => s ? `<p class="star">${esc(cap(s))}</p>` : "";
+const stars = a => (a || []).map(star).join("");
 
 function near(i) {
-  const score = j => (j.topics || []).filter(t => (i.topics || []).includes(t)).length * 2 + (j.group === i.group) * 1.5 + (j.kind === i.kind) * .5 - Math.abs(j.n - i.n) / 200;
+  const score = j => (j.topics || []).filter(t => (i.topics || []).includes(t)).length * 2 + (j.group === i.group) * 1.5 + (j.kind === i.kind) * .5 + (j.kind === "inbox" && i.kind === "inbox") - Math.abs(j.n - i.n) / 200;
   return ideas.filter(j => j !== i).sort((a, b) => score(b) - score(a)).slice(0, 4);
 }
 
 function open(i) {
   const run = shown(), k = run.indexOf(i), prev = run[k - 1], next = run[k + 1], url = safe(i.url);
-  const made = i.kind === "made", tags = [i.format, i.first && "Make this first", i.check && "Check first"].filter(Boolean);
+  const made = i.kind === "made", wall = i.kind === "fourthwall", wrong = i.group === "Facts don't hold", tags = [i.format, i.first && "Make this first", i.check && "Check first"].filter(Boolean);
   const src = i.source || (url ? new URL(i.url).hostname.replace("www.", "") : "");
   $("#right").innerHTML = `<div>
-    <div class="label"><span>No. ${i.n} / ${esc(i.group)}</span><span class="move"><button data-n="${prev?.n || ""}" ${prev ? "" : "disabled style='opacity:.3'"} aria-label="Previous idea">&lt;</button><button data-n="${next?.n || ""}" ${next ? "" : "disabled style='opacity:.3'"} aria-label="Next idea">&gt;</button><button data-close aria-label="Back to the overview">X</button></span></div>
+    <div class="label"><span>No. ${i.n} / ${HOMES[home(i)][0]} / ${esc(i.group)}</span><span class="move"><button data-n="${prev?.n || ""}" ${prev ? "" : "disabled style='opacity:.3'"} aria-label="Previous idea">&lt;</button><button data-n="${next?.n || ""}" ${next ? "" : "disabled style='opacity:.3'"} aria-label="Next idea">&gt;</button><button data-close aria-label="Back to the overview">X</button></span></div>
     <div class="open"><h2>${cap(i.title).split(/([\d][\d,.%]*|♥)/).map((s, k) => k % 2 ? `<span class="num">${esc(s)}</span>` : esc(s)).join("")}</h2><p class="lead">${esc(i.line)}</p>${tags.length ? `<p>${tags.map(t => `<span class="tag" style="margin-top:0">${esc(t)}</span>`).join("")}</p>` : ""}</div>
     ${block("The hook", star(i.hook))}
+    ${block("The object", star(i.object))}
+    ${block("In short", stars(i.summary))}
+    ${block("What stands out", stars(i.points))}
+    ${wrong ? block("What's wrong with it", star(i.fell)) + block("What it claimed", star(i.turn)) : ""}
+    ${wall && !wrong ? block("The turn", star(i.turn)) : ""}
+    ${block("The versions of it", stars(i.takes))}
+    ${i.group === "Story batch" ? "" : block("The question", star(i.ask))}
     ${i.fact !== i.line ? block(made ? "What happened" : "The story", star(i.fact)) : ""}
     ${block("How it unfolds", i.chain && `<ol class="steps">${i.chain.map(s => `<li><span>${esc(cap(s))}</span></li>`).join("")}</ol>`)}
-    ${block(made ? "Why it lands" : "The turn", star(i.turn))}
+    ${wall ? "" : block(made ? "Why it lands" : "The turn", star(i.turn))}
+    ${block("Why it's not obvious", star(i.why))}
+    ${block("Why it lands", star(i.lands))}
+    ${block("The lesson to steal", star(i.steal))}
+    ${i.group === "Story batch" ? block("How to dig", star(i.ask)) : ""}
+    ${wrong ? "" : block(i.group === "The bench" ? "Why it's waiting" : "Where it stands", star(i.fell))}
     ${block("Threads to pull", star(i.threads))}
     ${block("Before you make it", star(i.note))}
+    ${i.links ? `<h3 class="label">Sources:</h3><div class="links">${i.links.map(([n, u]) => safe(u) ? `<a href="${safe(u)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>` : esc(n)).join("<span>/</span>")}</div>` : ""}
     ${src ? `<h3 class="label">Source:</h3><div class="links">${url ? `<a href="${url}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src)}</div>` : ""}
     ${i.topics ? `<h3 class="label">Topics:</h3><div class="links">${i.topics.map(t => `<button data-topic="${esc(t)}">${esc(t)}</button>`).join("<span>/</span>")}</div>` : ""}
     <h3 class="label">Sits next to:</h3><div class="open near">${near(i).map(j => `<button class="star" data-n="${j.n}" style="margin:0">${esc(cap(j.title))}</button>`).join("")}</div>
@@ -207,11 +234,14 @@ function open(i) {
 }
 
 function overview() {
-  const has = Object.keys(KINDS).filter(k => ideas.some(i => i.kind === k)), all = tally(ideas).sort((a, b) => b[1] - a[1]), most = all[0][1];
+  const pool = ideas.filter(i => within(i, at.kind)), all = tally(pool).sort((a, b) => b[1] - a[1]), most = all[0][1];
+  const row = (k, v) => { const n = ideas.filter(i => within(i, k)).length; return n ? `<button data-kind="${k}" style="margin:0"><span class="top"><b>${n}</b><u>${v[0]}</u></span><span>${v[1]}</span></button>` : ""; };
+  const every = at.kind === "all", name = every ? "" : (HOMES[at.kind] || KINDS[at.kind])[0];
   $("#right").innerHTML = `<div><div class="label"><span>What's in here:</span></div>
-    <div class="open"><p class="lead">${ideas.length} ideas for Storytime Kid, each explained in a line. Open one for the whole thing.</p></div>
-    <h3 class="label">The kinds:</h3><div class="open kinds">${has.map(k => `<button data-kind="${k}" style="margin:0"><span class="top"><b>${ideas.filter(i => i.kind === k).length}</b><u>${KINDS[k][0]}</u></span><span>${KINDS[k][1]}</span></button>`).join("")}</div>
-    <h3 class="label">Where they sit:</h3><div class="open">${all.map(([g, n]) => `<button class="count" data-go="${esc(g)}" style="margin:0"><span>${esc(g)}</span><i style="width:${n / most * 100}%"></i><span>${n}</span></button>`).join("")}</div>
+    <div class="open"><p class="lead">${every ? `${ideas.length} ideas from three places, each explained in a line. Open one for the whole thing.` : `${pool.length} ideas in ${name}. ${esc(about(at.kind))}`}</p></div>
+    ${every ? `<h3 class="label">Where they live:</h3><div class="open kinds">${Object.entries(HOMES).map(([k, v]) => row(k, v)).join("")}</div>` : ""}
+    ${every || at.kind === "kid" ? `<h3 class="label">Kinds of Storytime Kid idea:</h3><div class="open kinds">${Object.entries(KINDS).map(([k, v]) => row(k, v)).join("")}</div>` : ""}
+    <h3 class="label">How they're sorted:</h3><div class="open">${all.map(([g, n]) => `<button class="count" data-go="${esc(g)}" style="margin:0"><span>${esc(g)}</span><i style="width:${n / most * 100}%"></i><span>${n}</span></button>`).join("")}</div>
     <p class="open foot">Last new idea came in on ${esc(when(newest))}. The page checks the vault every night.</p></div>`;
   const i = shown()[0] || ideas[0];
   art.show(subject(i), i.n);
@@ -225,7 +255,7 @@ function go(n, push = true) {
   at.n = i ? i.n : 0;
   document.body.classList.toggle("over", !!i);
   if (push) history.pushState(null, "", i ? "#" + i.n : location.pathname + location.search);
-  document.title = i ? cap(i.title) + " · Storytime Kid ideas" : "Storytime Kid ideas";
+  document.title = i ? cap(i.title) + " · Idea dashboard" : "Idea dashboard";
   i ? open(i) : overview();
   $("#right").scrollTop = 0;
   document.querySelectorAll(".idea").forEach(b => b.setAttribute("aria-current", +b.dataset.n === at.n));

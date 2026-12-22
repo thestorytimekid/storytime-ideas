@@ -101,6 +101,32 @@ const SCENES = {
       r=U(r,vec2(disc(q-vec3(0,-.03,.45),.36,.2),.1));vec3 k=q-vec3(0,-.03,.45);r=U(r,vec2(max(tor(k-vec3(0,0,.2),.33,.045),-1.),.9));r=U(r,vec2(length(k-vec3(0,0,-.05))-.31,length(k.xy-vec2(-.1,.1))<.08?2.:.03));
       r=U(r,vec2(cyl(q-vec3(.55,.5,0),.09,.06),.2));r=U(r,vec2(cyl(p-vec3(0,1.45,0),.12,.12),.2));
       for(int i=0;i<3;i++){float a=float(i)*2.094+.52;r=U(r,vec2(cap(p,vec3(0,1.4,0),vec3(cos(a)*.95,.03,sin(a)*.95),.045),.25));}return r;}`,
+  trophy: `vec2 map(vec3 p){vec2 r=vec2(box(p-vec3(0,.2,0),vec3(.62,.2,.62),.02),.12);r=U(r,vec2(box(p-vec3(0,.21,.62),vec3(.34,.1,.02),.0),.95));r=U(r,vec2(box(p-vec3(0,.46,0),vec3(.46,.07,.46),.02),.3));
+      float y=(p.y-.5)/2.;float rr=lathe(y,.36,.1,.16,.62,.8,.86);float c=max((length(p.xz)-rr)*.6,abs(p.y-1.5)-1.);c=max(c,-max(length(p.xz)-rr+.07,-(p.y-1.55))*.7);r=U(r,vec2(c,abs(p.y-2.36)<.05?.25:.92));
+      vec3 h=p-vec3(0,1.92,0);h.x=abs(h.x)-.86;h.y*=.8;r=U(r,vec2(tor(h,.34,.06)*.8,.75));return r;}`,
+  bench: `vec2 map(vec3 p){vec2 r=vec2(9,0);vec3 q=p;q.x=abs(q.x)-1.15;
+      for(int i=0;i<4;i++){float f=float(i);r=U(r,vec2(box(p-vec3(0,.78,-.32+.24*f),vec3(1.5,.045,.095),.015),.9));}
+      for(int i=0;i<3;i++){float f=float(i);vec3 b=p-vec3(0,1.12+.27*f,-.5-.07*f);b.yz*=R(.2);r=U(r,vec2(box(b,vec3(1.5,.1,.04),.015),.85));}
+      r=U(r,vec2(cap(q,vec3(0,.74,.42),vec3(0,0,.5),.055),.1));r=U(r,vec2(cap(q,vec3(0,1.75,-.72),vec3(0,.72,-.42),.055),.1));r=U(r,vec2(cap(q,vec3(0,.72,-.42),vec3(0,0,-.6),.055),.1));
+      r=U(r,vec2(cap(q,vec3(0,1.15,-.5),vec3(0,1.12,.42),.05),.1));r=U(r,vec2(cap(q,vec3(0,1.12,.42),vec3(0,.74,.42),.05),.1));
+      vec3 n=p-vec3(.55,.88,.0);n.xz*=R(.35);return U(r,vec2(box(n,vec3(.36,.05,.26),.01),fract(n.z*9.)<.3?.3:1.));}`,
+  crate: `vec2 map(vec3 p){vec3 q=p-vec3(0,.62,0);float b=max(box(q,vec3(1.15,.6,.8),.02),-box(q-vec3(0,.2,0),vec3(1.05,.7,.7),.01));float g=abs(fract(q.y*2.5)-.5);vec2 r=vec2(b,g<.05?.05:.6);
+      vec3 k=q;k.xz=abs(k.xz)-vec2(1.1,.8);r=U(r,vec2(box(k,vec3(.1,.62,.04),.01),.85));
+      for(int i=0;i<4;i++){float f=float(i);vec3 s=p-vec3(-.7+.44*f,1.25+.16*sin(f*2.7),.1*cos(f*4.));s.xy*=R(.24*sin(f*3.3));s.zy*=R(.12*cos(f*2.));float l=step(.55,fract(s.y*6.))*step(abs(s.x),.13);r=U(r,vec2(box(s,vec3(.18,.72,.45),.02),mod(f,2.)<.5?.97-.6*l:.16+.7*l));}
+      return r;}`,
+  scales: `vec2 map(vec3 p){vec2 r=vec2(cyl(p-vec3(0,.1,0),.72,.1)-.02,.25);r=U(r,vec2(cyl(p-vec3(0,.28,0),.4,.08)-.02,.5));r=U(r,vec2(cyl(p-vec3(0,1.4,0),.07,1.15),.85));r=U(r,vec2(length(p-vec3(0,2.62,0))-.14,.9));
+      float t=.2+.03*sin(uT*1.3);vec3 b=p-vec3(0,2.42,0);b.xy*=R(t);r=U(r,vec2(cap(b,vec3(-1.35,0,0),vec3(1.35,0,0),.055),.2));
+      for(int i=0;i<2;i++){float s=float(i)*2.-1.;vec3 e=vec3(s*1.35*cos(t),2.42+s*1.35*sin(t)*-1.,0);vec3 q=p-e;for(int j=0;j<3;j++){float a=float(j)*2.094;r=U(r,vec2(cap(q,vec3(0),vec3(cos(a)*.5,-1.0,sin(a)*.5),.02),.1));}
+        vec3 d=q+vec3(0,1.02,0);float bowl=max(abs(length(d-vec3(0,.5,0))-.76)-.03,d.y+.02);r=U(r,vec2(bowl*.8,.92));if(s>0.)r=U(r,vec2(box(d-vec3(0,.02,0),vec3(.24,.24,.24),.03),.12));else r=U(r,vec2(ell(d+vec3(0,.1,0),vec3(.2,.1,.2)),.95));}return r;}`,
+  mask: `vec2 map(vec3 p){vec2 r=vec2(9,0);for(int i=0;i<2;i++){float s=float(i)*2.-1.;vec3 q=p-vec3(s*.72,1.45-s*.2,s*-.2);q.xy*=R(s*.2);q.xz*=R(-.2-s*.12);
+        float w=.74-.16*smoothstep(.1,-1.,q.y);float d=ell(q,vec3(w,.98,.42));d=max(d,-q.z-.02);d=max(d,-ell(q,vec3(w-.08,.9,.34)));
+        vec2 e=vec2(abs(q.x)-.28,q.y-.2);e.y-=s*.16*(e.x)*-1.;float eye=length(e*vec2(1.,1.7))-.17;vec2 m=q.xy-vec2(0,-.42);float bend=s*-.95*m.x*m.x+s*.1;float mouth=max(abs(m.y+bend*1.2)-.1,abs(m.x)-.36);
+        float hole=min(eye,mouth);d=max(d,-hole);float nose=ell(q-vec3(0,-.06,.42),vec3(.09,.22,.12));d=smin(d,nose,.1);r=U(r,vec2(d*.7,s<0.?.86:.3));r=U(r,vec2(max(ell(q,vec3(w-.1,.88,.3)),-q.z-.02),s<0.?0.:2.));}
+      return r;}`,
+  record: `vec2 map(vec3 p){vec2 r=vec2(box(p-vec3(0,.3,0),vec3(1.5,.24,1.15),.05),.5);r=U(r,vec2(box(p-vec3(0,.3,1.15),vec3(1.2,.1,.02),0.),.9));vec3 q=p-vec3(-.25,.62,0);q.xz*=R(uT*1.2);float l=length(q.xz);
+      float g=l<.36?(l<.05?0.:abs(q.x)<.05?.2:.95):.08+.2*step(.6,fract(l*11.));r=U(r,vec2(cyl(q,1.02,.035),g));r=U(r,vec2(cyl(p-vec3(-.25,.7,0),.04,.08),.9));
+      vec3 a=p-vec3(1.12,.72,-.7);r=U(r,vec2(cyl(a,.17,.17),.9));r=U(r,vec2(cap(a,vec3(0,.16,0),vec3(-.22,.1,1.05),.045),.95));r=U(r,vec2(cap(a,vec3(-.22,.1,1.05),vec3(-.52,.02,1.28),.06),.85));
+      return U(r,vec2(cyl(p-vec3(1.12,.58,.75),.12,.06),.15));}`,
   pencil: `vec2 map(vec3 p){vec3 q=p-vec3(0,1.3,0);q.xy*=R(.38);float a=atan(q.z,q.x);float hx=cos(mod(a,1.0472)-.5236)*length(q.xz);float body=max(hx-.2,abs(q.y-.2)-1.05);float cone=max(length(q.xz)*.93+(-q.y-1.5)*.32*-1.*-1.-.0,abs(q.y+1.15)-.3);
       cone=max(length(q.xz)-.22*clamp((q.y+1.45)/.6,0.,1.),abs(q.y+1.15)-.32);vec2 r=vec2(body*.9,mod(floor((a+3.1416)/1.0472),2.)<.5?.9:.35);r=U(r,vec2(cone*.8,q.y<-1.25?0.:1.));
       r=U(r,vec2(cyl(q-vec3(0,1.33,0),.2,.1),.5+.4*step(.5,fract(q.y*14.))));r=U(r,vec2(cyl(q-vec3(0,1.53,0),.18,.1)-.02,.15));
@@ -132,12 +158,16 @@ void main(){
   float r=bay(floor(f/3.)+floor(uSeed*9.));if(uMix<1.&&r>uMix)discard;
   gl_FragColor=vec4(mix(vec3(.925,.898,.847),vec3(.153,.145,.137),ink),1.);
 }`;
-const ZOOM = { volcano: 1.75, hole: 1.75, reel: 1.95, television: 2.15, cup: 1.95, bottle: 2.05, magnifier: 1.95, cursor: 2.05, house: 2.1, amphora: 2.4, column: 2.1, camera: 2.4 };
+const ZOOM = { volcano: 1.75, hole: 1.75, reel: 1.95, television: 2.15, cup: 1.95, bottle: 2.05, magnifier: 1.95, cursor: 2.05, house: 2.1, amphora: 2.4, column: 2.1, camera: 2.4, trophy: 2.3, bench: 2.05, crate: 2.25, scales: 1.85, mask: 2.15, record: 2.25 };
 const VERT = `attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}`;
 
 const SUBJECT = { "Screen and self": "television", "Internet anthropology": "cursor", "The middle-class boy": "house", "Origins": "column",
   "Behind the research": "magnifier", "Rabbit hole": "hole", "Life": "candle", "Odd couple": "rings", "Origin": "egg", "Accident": "cup", "Flip": "coin",
-  "Event": "volcano", "Object": "amphora", "Personal": "door", "Screen": "reel", "Across culture": "bottle", "Captured": "pencil", "extra": "camera" };
+  "Event": "volcano", "Object": "amphora", "Personal": "door", "Screen": "reel", "Across culture": "bottle", "Captured": "pencil", "extra": "camera",
+  // Fourthwall, by where each idea fell
+  "The shortlist": "trophy", "The top 25": "trophy", "The bench": "bench", "Never researched": "pencil", "Set aside": "crate", "Facts don't hold": "scales", "Not a Fourthwall story": "door", "Story batch": "magnifier", "New batch": "egg",
+  // the Writing studio inbox, by subject
+  "Storytelling": "mask", "Technology": "cursor", "Culture": "amphora", "Psychology": "candle", "Business": "coin", "AI": "television", "History": "column", "Systems Thinking": "rings", "Personal Development": "door", "Music": "record", "Philosophy": "egg", "Creativity": "pencil", "Writing": "pencil", "Economics": "coin", "Marketing": "bottle", "Branding": "bottle", "Worldbuilding": "volcano", "Education": "magnifier" };
 
 class Art {
   constructor(canvas) {
