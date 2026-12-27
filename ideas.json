@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23",
+ "built": "2026-12-28",
  "ideas": [
   {
    "id": "2026-11-16#1",
@@ -6141,6 +6141,115 @@
    ],
    "n": 358,
    "line": "No-code tools bet that coding would stay hard, and then it got easy."
+  },
+  {
+   "id": "2026-12-28#1",
+   "kind": "argument",
+   "group": "Origins",
+   "batch": "2026-12-28",
+   "title": "The men who made Superman sorted mail",
+   "first": true,
+   "format": "Carousel",
+   "hook": "Two 24-year-olds invented Superman. They were paid $130 for it. Forever.",
+   "chain": [
+    "Literate Machine: in 1938 Jerry Siegel and Joe Shuster sold the first Superman story at $10 a page and, as was normal, signed over the character",
+    "it sold hundreds of thousands of copies and started the superhero boom",
+    "radio, cartoons, serials, TV and Broadway followed, with no royalties to them",
+    "they sued in 1947, lost, and lost their credit too",
+    "by the 60s Shuster, his eyesight failing, was delivering parcels; later Siegel sorted mail",
+    "only in 1976, with the first big film on the way, other artists shamed the company into a $20,000 pension and their names back on the page."
+   ],
+   "turn": "We had our own version. For decades the voice and the star got the money, and the man who wrote the song got a one-off fee. Our lyricists had to fight for a law before they saw a rupee in royalties. Superman can fly. The people who imagine him usually can't even keep him.",
+   "note": "Check each Siegel and Shuster detail (the $130, the parcel and mail jobs, the 1976 pension) against a second source before it goes on screen. The Indian turn rests on the 2012 Copyright Amendment and Javed Akhtar's campaign for lyricists' royalties: check the facts and how well it worked before naming either. The rest of the post is about the Ellison buy-up and US politics: leave all of that out, and check the James Gunn firing before mentioning it at all.",
+   "source": "Literate Machine, \"James Gunn, David Ellison, and the Commodification of Our Minds\" (Dec 2026).",
+   "n": 359,
+   "line": "Superman's two creators sold him for $130 and ended up delivering parcels; our songwriters had the same fight.",
+   "check": true
+  },
+  {
+   "id": "2026-12-28#2",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-12-28",
+   "title": "You were meant to conquer a city by thirty",
+   "first": true,
+   "format": "Reel (to camera)",
+   "hook": "Timur conquered his first city at thirty. If you're over thirty-five and haven't, it's over.",
+   "chain": [
+    "Sam Kriss, writing from Samarkand: Timur, the great and cruel warlord, took his first city in 1366, aged about thirty",
+    "Kriss plays it as a life-stage deadline: still under thirty? You've got time",
+    "thirty-one, thirty-two, maybe still a chance",
+    "thirty-five and no city? You're done."
+   ],
+   "turn": "It's a joke because we recognise it. Settled by 25. Married by 28. House by 30. \"Sharma ji's son already has a city.\" We hold ourselves to deadlines that are about as sensible as a warlord's, set by people who never asked what we wanted to conquer.",
+   "note": "Kriss's riff is a joke, so keep the tone light. Check the date and Timur's age (born 1336; sources differ on which city counts as his first). Only the free opening came through; the rest of the post is behind his paywall and isn't needed.",
+   "source": "Sam Kriss, \"Numb in Central Asia, part 5: To signify the slaughter of the gods\" (Dec 2026).",
+   "n": 360,
+   "line": "A warlord's joke deadline of thirty, set beside the 'settled by 25, married by 28' clock we all grew up on."
+  },
+  {
+   "id": "2026-12-28#3",
+   "kind": "argument",
+   "group": "The middle-class boy",
+   "batch": "2026-12-28",
+   "title": "The useless third",
+   "first": true,
+   "format": "Reel (to camera)",
+   "hook": "Every time your mum called it \"timepass\", she was talking about the most useful hours of your week.",
+   "chain": [
+    "Kevin Kelly: engineers worship efficiency, and the rest of us copy them",
+    "but nothing new arrives in one go; it takes detours, dead ends and junk",
+    "even whole fields pay this price: most inventions, most art, most experiments fail, and that's how the good ones get found",
+    "his rule of thumb is about a third of your time exploring, two thirds polishing",
+    "he calls the useless third a creativity tax, and pays it every day by making art that's cool and useless."
+   ],
+   "turn": "We were raised on the other two thirds. Every hour had to show up in marks. The hundred hours on a video game, the cricket stats, the songs written in the back of a notebook were the things that were meant to go. Kelly's point is that they were the only part nobody else could have copied.",
+   "note": "The one-third figure is Kelly's loose \"some evidence\" claim, not a study: say it as his rule of thumb, never as a fact. Pairs loosely with #3 in the 21 Dec batch (the fee that hasn't moved), which was about money, not time.",
+   "source": "Kevin Kelly, \"In Praise of Inefficiency\" (The Technium, Dec 2026).",
+   "n": 361,
+   "line": "The hours our parents called timepass may be the creativity tax that makes anything original possible."
+  },
+  {
+   "id": "2026-12-28#4",
+   "kind": "argument",
+   "group": "Internet anthropology",
+   "batch": "2026-12-28",
+   "title": "Train your feed before it trains you",
+   "format": "Carousel",
+   "hook": "A music critic got so sick of his YouTube that he deleted his whole history and started again.",
+   "chain": [
+    "Ted Gioia: one basketball clip and he got hundreds more; one bad comedy clip and he got the comedian's whole catalogue",
+    "the feed decided it knew him and stopped showing him anything new",
+    "so he wiped his history, then went round subscribing to every serious channel and venue he trusted",
+    "he still clicks good things he won't watch, just to teach it",
+    "and when he wants something mindless, he signs out first, so the junk never counts."
+   ],
+   "turn": "Most of us never notice the feed is a record of what we clicked when we were tired. Signing out to watch junk sounds mad. It's actually the only diet most of us have never tried: a feed that remembers who you want to be, not who you were at 1am.",
+   "note": "Close to #11 in the 16 Nov batch (\"The algorithm can only recommend the past\"), but that card was about culture standing still; this one is a how-to about your own feed. Make only one of them soon. His steps are one man's habit: test them on a fresh account before saying they work.",
+   "source": "Ted Gioia, \"How I Fought the YouTube Algorithm (and Won)\" (The Honest Broker, Dec 2026).",
+   "n": 362,
+   "line": "One critic wiped his YouTube history and retrained it; your feed remembers you at your most tired."
+  },
+  {
+   "id": "2026-12-28#5",
+   "kind": "argument",
+   "group": "Screen and self",
+   "batch": "2026-12-28",
+   "title": "All the validation, none of the relief",
+   "format": "Reel (to camera)",
+   "hook": "Your feed tells you, ten times a day, that you are enough. So why does nobody seem to feel it?",
+   "chain": [
+    "Freddie deBoer: there's a way of living, built from therapy words, self-help, affirmation memes and astrology, that says the right adult state is calm, untroubled self-belief",
+    "under it, every bad feeling (envy, fear, disappointment) is a sign that something's wrong and someone has wronged you",
+    "his question, asked gently: is it working?",
+    "in his experience, the people most fluent in it are among the most anxious, self-punishing people he knows."
+   ],
+   "turn": "Our parents had about three words for how they felt. We have a hundred, and a reel for each. Maybe naming every feeling isn't the same as being able to sit with one. The meme says you deserve to feel good. Nobody posts the bit where feeling bad is sometimes just Tuesday.",
+   "note": "Sensitive: deBoer is plugging a book that argues against parts of disability and therapy culture, and his claim is personal observation, not data. Keep the card on affirmation memes, never on anyone's real diagnosis or on therapy itself. The post breaks off at \"Read more\": read the full piece before using it. Needs a careful script.",
+   "source": "Freddie deBoer, \"You Can Call the Pebble Death\" (Dec 2026).",
+   "n": 363,
+   "line": "Affirmation memes say you are enough ten times a day, yet the people fluent in them seem no calmer.",
+   "check": true
   }
  ]
 }
